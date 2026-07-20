@@ -1,0 +1,6830 @@
+[
+  {
+    "id": "drink",
+    "word": "drink",
+    "ipa_uk": "/dɹɪŋk/",
+    "ipa_us": "/dɹɪŋk/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To consume (a liquid) through the mouth."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(metonymic) To consume the liquid contained within (a bottle, glass, etc.)."
+      }
+    ],
+    "examples": [
+      "He drank the water I gave him.",
+      "Jack drank the whole bottle by himself."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drink-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "drive",
+    "word": "drive",
+    "ipa_uk": "/dɹaɪv/",
+    "ipa_us": "/dɹaɪv/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Motivation to do or achieve something; ability coupled with ambition."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Violent or rapid motion; a rushing onward or away; especially, a forced or hurried dispatch of business."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To provide an impetus for motion or other physical change, to move an object by means of the provision of force thereto."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To provide an impetus for a non-physical change, especially a change in one's state of mind."
+      }
+    ],
+    "examples": [
+      "Crassus had wealth and wit, but Pompey had drive and Caesar as much again.",
+      "You drive nails into wood with a hammer."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/drive-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drive-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "driver",
+    "word": "driver",
+    "ipa_uk": "/ˈdɹaɪ.və(ɹ)/",
+    "ipa_us": "/ˈdɹaɪvɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One who drives something, in any sense of the verb to drive."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Something that drives something, in any sense of the verb to drive."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/driver-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "driving",
+    "word": "driving",
+    "ipa_uk": "/ˈdɹaɪvɪŋ/",
+    "ipa_us": "/ˈdɹaɪvɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To provide an impetus for motion or other physical change, to move an object by means of the provision of force thereto."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To provide an impetus for a non-physical change, especially a change in one's state of mind."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "That drives (a mechanism or process)."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of wind, rain, etc That drives forcefully; strong; forceful; violent"
+      }
+    ],
+    "examples": [
+      "You drive nails into wood with a hammer.",
+      "My wife's constant harping about the condition of the house threatens to drive me to distraction."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/driving-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "dropout",
+    "word": "dropout",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Someone who has left an educational institution without completing the course"
+      },
+      {
+        "pos": "noun",
+        "gloss": "Someone who has opted out of conventional society."
+      }
+    ],
+    "examples": [
+      "The politicians of the world are mere political university dropouts."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "drugstore",
+    "word": "drugstore",
+    "ipa_uk": "/ˈdɹʌɡ.stɔɹ/",
+    "ipa_us": "/ˈdɹʌɡ.stɔː(ɹ)/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A pharmacy; a retail store, the main product of which is medications (usually both prescription and non-prescription), along with first aid and other similar products."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/drugstore-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "drunk",
+    "word": "drunk",
+    "ipa_uk": "/dɹʌŋk/",
+    "ipa_us": "/dɹʌŋk/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To consume (a liquid) through the mouth."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(metonymic) To consume the liquid contained within (a bottle, glass, etc.)."
+      },
+      {
+        "pos": "noun",
+        "gloss": "One who is intoxicated with alcohol."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A habitual drinker, especially one who is frequently intoxicated."
+      }
+    ],
+    "examples": [
+      "He drank the water I gave him.",
+      "Jack drank the whole bottle by himself."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drunk-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "dryoff",
+    "word": "dryoff",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To make dry. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To become dry. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive, agriculture) To cease milking a cow in preparation for calving. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "dryup",
+    "word": "dryup",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To become dry (often of weather); to lose water. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To cause to become dry. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To gradually decrease and eventually cease. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "during",
+    "word": "during",
+    "ipa_uk": "/ˈdjɔː.ɹɪŋ/",
+    "ipa_us": "/ˈdʒɔːɹɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To last, continue, endure."
+      },
+      {
+        "pos": "preposition",
+        "gloss": "For all of a given time interval."
+      },
+      {
+        "pos": "preposition",
+        "gloss": "At any time or period within a given time interval."
+      }
+    ],
+    "examples": [
+      "I lived with my parents during the 1970s.",
+      "I lived with my parents at several points during the 1980s."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/during-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/during-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "dying",
+    "word": "dying",
+    "ipa_uk": "/ˈdaɪ.ɪŋ/",
+    "ipa_us": "/ˈdaɪ.ɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To stop living; to become dead; to undergo death."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To (stop living and) undergo (a specified death)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To colour with dye, or as if with dye."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The process of approaching death; loss of life; less precisely, death."
+      }
+    ],
+    "examples": [
+      "He died a hero's death."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/dying-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eachother",
+    "word": "eachother",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "pronoun",
+        "gloss": "(reciprocal pronoun) To one another; one to the other; signifies that a verb applies to two or more entities both as subjects and as direct objects:"
+      }
+    ],
+    "examples": [
+      "Jack and Robert loved each other."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "early",
+    "word": "early",
+    "ipa_uk": "/ˈɜː.li/",
+    "ipa_us": "/ˈɝli/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A shift (scheduled work period) that takes place early in the day."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "At a time in advance of the usual or expected event."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Arriving a time before expected; sooner than on time."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "At a time before expected; sooner than usual."
+      }
+    ],
+    "examples": [
+      "at eleven, we went for an early lunch;  she began reading at an early age;  his mother suffered an early death",
+      "The early guests sipped their punch and avoided each other's eyes."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/early-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/early-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "earth",
+    "word": "earth",
+    "ipa_uk": "/ɜːθ/",
+    "ipa_us": "/ɝθ/",
+    "defs": [
+      {
+        "pos": "proper noun",
+        "gloss": "The third planet of the Solar System; the world upon which humans live."
+      },
+      {
+        "pos": "proper noun",
+        "gloss": "The personification of the Earth or earth, as a fertile woman or goddess."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Soil."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Any general rock-based material."
+      }
+    ],
+    "examples": [
+      "This is good earth for growing potatoes.",
+      "She sighed when the plane's wheels finally touched earth."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/earth-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/earth-us.ogg",
+    "cefr": "B2"
+  },
+  {
+    "id": "easily",
+    "word": "easily",
+    "ipa_uk": "/ˈiː.zə.liː/",
+    "ipa_us": "/ˈiː.zə.liː/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "Comfortably, without discomfort or anxiety."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Without difficulty."
+      }
+    ],
+    "examples": [
+      "Individuals without a family network are easily controlled."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/easily-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eastern",
+    "word": "eastern",
+    "ipa_uk": "/ˈiːstən/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Of, facing, situated in, or related to the east."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "(of a wind) Blowing from the east; easterly."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eastern-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eatout",
+    "word": "eatout",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To dine at a restaurant or such public place. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To erode or encroach upon by gradually consuming. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive, slang) To reprimand severely. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "eatup",
+    "word": "eatup",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(ambitransitive) To consume completely. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive, slang, figurative) To cause (someone) to obsess; to figuratively consume (someone). "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive, slang) To acclaim or praise (someone or something); to consume (absorb information). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "economic",
+    "word": "economic",
+    "ipa_uk": "/ˌiːkəˈnɒmɪk/",
+    "ipa_us": "/ˌɛkəˈnɑmɪk/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Pertaining to an economy."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Frugal; cheap (in the sense of representing good value); economical."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "economy",
+    "word": "economy",
+    "ipa_uk": "/iːˈkɒn.ə.mi/",
+    "ipa_us": "/iːˈkɑn.ə.mi/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Effective management of a community or system, or especially its resources."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The study of money, currency and trade, and the efficient use of resources."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Cheap to run; using minimal resources; representing good value for money."
+      }
+    ],
+    "examples": [
+      "Economy size."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/economy-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "edition",
+    "word": "edition",
+    "ipa_uk": "/əˈdɪʃən/",
+    "ipa_us": "/əˈdɪʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A written work edited and published, as by a certain editor or in a certain manner."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The whole number of copies of a work printed and published at one time."
+      }
+    ],
+    "examples": [
+      "The first edition was soon sold."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/edition-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "editor",
+    "word": "editor",
+    "ipa_uk": "/ˈɛdɪtə/",
+    "ipa_us": "/ˈɛdɪtəɹ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person who edits or makes changes to documents."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A copy editor."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/editor-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/editor-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "educate",
+    "word": "educate",
+    "ipa_uk": "/ˈedʒɘkæet/",
+    "ipa_us": "/ˈɛdjʊkeɪt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To instruct or train"
+      }
+    ],
+    "examples": [
+      "Wang said such changes to the Baishui glacier provide the chance to educate visitors about global warming."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/educate-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/educate-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "educated",
+    "word": "educated",
+    "ipa_uk": "/ˈɛdjuːkeɪtɪd/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To instruct or train"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having attained a level of higher education, such as a college degree."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Based on relevant information."
+      }
+    ],
+    "examples": [
+      "Wang said such changes to the Baishui glacier provide the chance to educate visitors about global warming."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "education",
+    "word": "education",
+    "ipa_uk": "/ˌɛdjʊˈkeɪʃn̩/",
+    "ipa_us": "/ˌɛdjʊˈkeɪʃn̩/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The process of imparting knowledge, skill and judgment."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Facts, skills and ideas that have been learned, either formally or informally."
+      }
+    ],
+    "examples": [
+      "2016-06-17 AROP JOSEPH \"Education is the slight hammer that breaks the yoke of ignorance, and moulds knowledge, skills, ideas, good moral values in a person be it a child, a youth or full grown adult. no matter a persons age learning never stops\".",
+      "He has had a classical education."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/education-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/education-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "effect",
+    "word": "effect",
+    "ipa_uk": "/ɪˈfɛkt/",
+    "ipa_us": "/əˈfɛkt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The result or outcome of a cause."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Impression left on the mind; sensation produced."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make or bring about; to implement."
+      }
+    ],
+    "examples": [
+      "The effect of the hurricane was a devastated landscape.",
+      "The best way to effect change is to work with existing stakeholders."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/effect-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effect-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "effective",
+    "word": "effective",
+    "ipa_uk": "/əˈfɛktɪv/",
+    "ipa_us": "/əˈfɛktɪv/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A soldier fit for duty"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having the power to produce a required effect or effects."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Producing a decided or decisive effect."
+      }
+    ],
+    "examples": [
+      "The pill is an effective method of birth control.",
+      "The president delivered an effective speech!"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effective-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "effectively",
+    "word": "effectively",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In an efficient or effective manner; with powerful effect."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Essentially, in effect, for all practical purposes."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "efficient",
+    "word": "efficient",
+    "ipa_uk": "/əˈfɪʃənt/",
+    "ipa_us": "/ɪˈfɪʃənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A cause; something that causes an effect"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Making good, thorough, or careful use of resources; not consuming extra. Especially, making good use of time or energy"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Expressing the proportion of consumed energy that was successfully used in a process; the ratio of useful output to total input"
+      }
+    ],
+    "examples": [
+      "An efficient process would automate all the routine work.",
+      "The motor is only 20% efficient at that temperature."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/efficient-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "efficiently",
+    "word": "efficiently",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In an efficient manner."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "effort",
+    "word": "effort",
+    "ipa_uk": "/ˈɛfət/",
+    "ipa_us": "/ˈɛfɚt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The work involved in performing an activity; exertion."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An endeavour."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make an effort."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To strengthen, fortify or stimulate"
+      }
+    ],
+    "examples": [
+      "It took a lot of effort to find a decent-sized, fully-furnished apartment within walking distance of the office.   He made a conscious effort to not appear affected by the stories in the paper.",
+      "Although he didn't win any medals, Johnson's effort at the Olympics won over many fans."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effort-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eight",
+    "word": "eight",
+    "ipa_uk": "/eɪt/",
+    "ipa_us": "/eɪt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The digit/figure 8."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Any of the four cards in a normal deck with the value eight."
+      },
+      {
+        "pos": "numeral",
+        "gloss": "A numerical value equal to 8; the number occurring after seven and before nine."
+      },
+      {
+        "pos": "numeral",
+        "gloss": "Describing a group or set with eight elements."
+      }
+    ],
+    "examples": [
+      "He works eight hours a day."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eight-1-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eighteen",
+    "word": "eighteen",
+    "ipa_uk": "/ˈeɪ.tiːn/",
+    "ipa_us": "/ˈeɪ(t).tin/",
+    "defs": [
+      {
+        "pos": "numeral",
+        "gloss": "The cardinal number occurring after seventeen and before nineteen, represented in Roman numerals as XVIII and in Arabic numerals as 18."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eighteen-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eighteenth",
+    "word": "eighteenth",
+    "ipa_uk": "/ˌeɪˈtiːnθ/",
+    "ipa_us": "/ˌeɪˈtiːnθ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The person or thing in the eighteenth position."
+      },
+      {
+        "pos": "noun",
+        "gloss": "One of eighteen equal parts of a whole."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "The ordinal form of the number eighteen."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eighteenth-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eighth",
+    "word": "eighth",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "The ordinal form of the number eight. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The person or thing in the eighth position. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One of eight equal parts of a whole. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "eightieth",
+    "word": "eightieth",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "The ordinal form of the number eighty. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The person or thing in the eightieth position. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One of eighty equal parts of a whole. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "eighty",
+    "word": "eighty",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "the cardinal number that is the product of ten and eight"
+      },
+      {
+        "pos": "adj",
+        "gloss": "being ten more than seventy"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "either",
+    "word": "either",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adv",
+        "gloss": "(conjunctive, after a negative) As well. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "elbow",
+    "word": "elbow",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(anatomy) The joint between the upper arm and the forearm. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(by extension) Any turn or bend like that of the elbow, in a wall, building, coastline, etc.; an angular or jointed part of any structure, such as the raised arm of a chair or sofa, or a short pipe fitting, turning at an angle or bent. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A hit, strike, or blow with the elbow. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "elderly",
+    "word": "elderly",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "old; having lived for relatively many years. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(with definite article, collective) Older people as a whole. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(uncommon) An elderly person. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "elect",
+    "word": "elect",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To choose or make a decision (to do something). "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To choose (a candidate) in an election. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One chosen or set apart. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "election",
+    "word": "election",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A process of choosing a leader, members of parliament, councillors, or other representatives by popular vote. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The choice of a leader or representative by popular vote. "
+      },
+      {
+        "pos": "n",
+        "gloss": "An option that is selected. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "electric",
+    "word": "electric",
+    "ipa_uk": "/əˈlɛktɹɪk/",
+    "ipa_us": "/əˈlɛktɹɪk/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "(usually with definite article) Electricity; the electricity supply."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An electric car."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of, relating to, produced by, operated with, or utilising electricity; electrical."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of or relating to an electronic version of a musical instrument that has an acoustic equivalent."
+      }
+    ],
+    "examples": [
+      "We had to sit in the dark because the electric was cut off."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electric-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "electrical",
+    "word": "electrical",
+    "ipa_uk": "/ɪˈlɛktɹɪkəl/",
+    "ipa_us": "/ɪˈlɛktɹɪkəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An electrical engineer."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Related to electricity (or electronics)"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electrical-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "electricity",
+    "word": "electricity",
+    "ipa_uk": "/ɪˌlɛkˈtɹɪsɪti/",
+    "ipa_us": "/iˌlɛkˈtɹɪsɪti/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Originally, a property of amber and certain other nonconducting substances to attract lightweight material when rubbed, or the cause of this property; now understood to be a phenomenon caused by the distribution and movement of charged subatomic particles and their interaction with the electromagnetic field."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The study of electrical phenomena; the branch of science dealing with such phenomena."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electricity-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "electronic",
+    "word": "electronic",
+    "ipa_uk": "/ɪˌlɛkˈtɹɒn.ɪk/",
+    "ipa_us": "/ɪˌlɛkˈtɹɑn.ɪk/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": ": Of or pertaining to an electron or electrons."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Operating on the physical behavior of electrons, especially in semiconductors."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electronic-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "elegant",
+    "word": "elegant",
+    "ipa_uk": "/ˈɛl.ə.ɡənt/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Characterised by or exhibiting elegance."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Characterised by minimalism and intuitiveness while preserving exactness and precision."
+      }
+    ],
+    "examples": [
+      "an elegant solution"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/elegant-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "element",
+    "word": "element",
+    "ipa_uk": "/ˈɛlɪmənt/",
+    "ipa_us": "/ˈɛlɪmənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One of the simplest or essential parts or principles of which anything consists, or upon which the constitution or fundamental powers of anything are based."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A small part of the whole."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To compound of elements."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To constitute and be the elements of."
+      }
+    ],
+    "examples": [
+      "Letters are the elements of written language.",
+      "an element of doubt;  an element of the picture"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/element-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "elevator",
+    "word": "elevator",
+    "ipa_uk": "/ˈɛl.ə.veɪ.tɚ/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Anything that raises or uplifts."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A permanent construction with a built-in platform that is lifted vertically, used to transport people and goods."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "eleven",
+    "word": "eleven",
+    "ipa_uk": "/ɪˈlɛv.ən/",
+    "ipa_us": "/iˈlɛv.ən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A cricket team of eleven players. Hence first eleven - the team of best cricket players (at a school), second eleven - the \"B\" team, etc."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A football team of eleven players; the starting lineup."
+      },
+      {
+        "pos": "numeral",
+        "gloss": "The cardinal number occurring after ten and before twelve. Represented as 11 in Arabic digits."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/eleven-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eleven-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eleventh",
+    "word": "eleventh",
+    "ipa_uk": "/ɪˈlɛv.ənθ/",
+    "ipa_us": "/iˈlɛv.ənθ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The person or thing in the eleventh position."
+      },
+      {
+        "pos": "noun",
+        "gloss": "One of eleven equal parts of a whole."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "The ordinal form of the number eleven."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eleventh-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "elsewhere",
+    "word": "elsewhere",
+    "ipa_uk": "/ˌɛlsˈʍɛːə/",
+    "ipa_us": "/ˈɛlsˌʍɛːɹ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A place other than here."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "In or at some other place."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "To some other place."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/elsewhere-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "email",
+    "word": "email",
+    "ipa_uk": "/ˈiːmeɪl/",
+    "ipa_us": "/ˈiˌmeɪl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A system for transferring messages from one computer to another, usually through a network."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A quantity of messages sent through an email system."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To send an email or emails to."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(may take two objects) To send (something) through email."
+      }
+    ],
+    "examples": [
+      "He sent me his details via email.",
+      "I am searching through my old email."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/email-1-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "embarrass",
+    "word": "embarrass",
+    "ipa_uk": "/ɪmˈbæ.ɹəs/",
+    "ipa_us": "/ɪmˈbæ.ɹəs/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To humiliate; to disrupt somebody's composure or comfort with acting publicly or freely; to disconcert; to abash"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To hinder from liberty of movement; to impede; to obstruct."
+      }
+    ],
+    "examples": [
+      "The crowd's laughter and jeers embarrassed him.",
+      "The motion was advanced in order to embarrass the progress of the bill."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrass-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "embarrassed",
+    "word": "embarrassed",
+    "ipa_uk": "/ɪmˈbæɹ.əst/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To humiliate; to disrupt somebody's composure or comfort with acting publicly or freely; to disconcert; to abash"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To hinder from liberty of movement; to impede; to obstruct."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having a feeling of shameful discomfort."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Impeded; obstructed."
+      }
+    ],
+    "examples": [
+      "The crowd's laughter and jeers embarrassed him.",
+      "The motion was advanced in order to embarrass the progress of the bill."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "embarrassing",
+    "word": "embarrassing",
+    "ipa_uk": "/ɪmˈbæɹəsɪŋ/",
+    "ipa_us": "/ɪmˈbæɹəsɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To humiliate; to disrupt somebody's composure or comfort with acting publicly or freely; to disconcert; to abash"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To hinder from liberty of movement; to impede; to obstruct."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The action of the verb to embarrass; embarrassment."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Causing embarrassment; leading to a feeling of uncomfortable shame or self-consciousness."
+      }
+    ],
+    "examples": [
+      "The crowd's laughter and jeers embarrassed him.",
+      "The motion was advanced in order to embarrass the progress of the bill."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrassing-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrassing-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "emerge",
+    "word": "emerge",
+    "ipa_uk": "/iˈmɜːd͡ʒ/",
+    "ipa_us": "/iˈmɝd͡ʒ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To come into view."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To come out of a situation, object or a liquid."
+      }
+    ],
+    "examples": [
+      "He emerged unscathed from the accident."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "emergency",
+    "word": "emergency",
+    "ipa_uk": "/ɪˈmɝ.dʒən.si/",
+    "ipa_us": "/ɪˈmɝ.dʒən.si/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A situation which poses an immediate risk and which requires urgent attention."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The department of a hospital that treats emergencies."
+      }
+    ],
+    "examples": [
+      "Cardiac arrest is an emergency and if you find someone in cardiac arrest you should call 999 immediately."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emergency-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "emotion",
+    "word": "emotion",
+    "ipa_uk": "/iˈmoʊʃən/",
+    "ipa_us": "/ɪˈməʊʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person's internal state of being and involuntary physiological response to an object or a situation, based on or tied to physical state and sensory data."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A reaction by a non-human organism with behavioral and physiological elements similar to a person's response."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/emotion-ca.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emotion-ca.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "emotional",
+    "word": "emotional",
+    "ipa_uk": "/ɪˈməʊʃnəl/",
+    "ipa_us": "/iˈmoʊʃənəl/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Of or relating to the emotions."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Characterised by emotion."
+      }
+    ],
+    "examples": [
+      "emotional crisis"
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "emotionally",
+    "word": "emotionally",
+    "ipa_uk": "/iˈmoʊʃənəli/",
+    "ipa_us": "/ɪˈməʊʃənli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In an emotional manner; displaying emotion."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Regarding emotions."
+      }
+    ],
+    "examples": [
+      "Physically, it was easy, but emotionally it was the hardest thing I've ever done."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "emphasis",
+    "word": "emphasis",
+    "ipa_uk": "/ˈɛmfəsɪs/",
+    "ipa_us": "/ˈɛmfəsɪs/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Special weight or forcefulness given to something considered important."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Special attention or prominence given to something."
+      }
+    ],
+    "examples": [
+      "He paused for emphasis before saying who had won.",
+      "Anglia TV's emphasis is on Norwich and district."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emphasis-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "emphasize",
+    "word": "emphasize",
+    "ipa_uk": "/ˈɛm.fə.saɪz/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To stress, give emphasis or extra weight to (something)."
+      }
+    ],
+    "examples": [
+      "His two-fingered gesture emphasized what he had told his boss to do with his job."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "empire",
+    "word": "empire",
+    "ipa_uk": "/ˈɛmpaɪ.ə/",
+    "ipa_us": "/ˈɛmˌpaɪɚ/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "(furniture) Following or imitating a style popular during the First French Empire (1804–1814)."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "(of wine) Produced in a dependency of the British Empire or Commonwealth of Nations."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A political unit, typically having an extensive territory or comprising a number of territories or nations (especially one comprising one or more kingdoms) and ruled by a single supreme authority."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A political unit ruled by an emperor or empress."
+      }
+    ],
+    "examples": [
+      "the Russian empire",
+      "The Empire of Vietnam was a short-lived client state of Japan governing Vietnam between March 11 and August 23, 1945."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/empire-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "employ",
+    "word": "employ",
+    "ipa_uk": "/ɛmˈplɔɪ/",
+    "ipa_us": "/ɛmˈplɔɪ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The state of being an employee; employment."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The act of employing someone or making use of something; employment."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To hire (somebody for work or a job)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To use (somebody for a job, or something for a task)."
+      }
+    ],
+    "examples": [
+      "The school district has six thousand teachers in its employ.",
+      "Yesterday our local garage employed a new mechanic."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/employ-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "employee",
+    "word": "employee",
+    "ipa_uk": "/(ˌ)ɪm-/",
+    "ipa_us": "/(ˌ)ɪm-/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An individual who provides labor to a company or another person."
+      }
+    ],
+    "examples": [
+      "One way to encourage your employees to work harder is by giving them incentives."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/employee-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "employer",
+    "word": "employer",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A person, firm or other entity which pays for or hires the services of another person. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "employment",
+    "word": "employment",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "The occupation or work for which one is used, and often paid. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The state of being employed. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The act of employing. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "empty",
+    "word": "empty",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Devoid of content; containing nothing or nobody; vacant. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "(computing, programming, mathematics) Containing no elements (as of a string, array, or set), opposed to being null (having no valid value). "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Unable to satisfy; hollow; vain. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "enable",
+    "word": "enable",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "To make somebody able (to do, or to be, something); to give sufficient ability or power to do or to be; to give strength or ability to. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To yield the opportunity or provide the possibility for something; to provide with means, opportunities, and the like. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To qualify or approve for some role or position; to render sanction or authorization to; to confirm suitability for. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "encounter",
+    "word": "encounter",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To meet (someone) or find (something), especially unexpectedly. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A meeting, especially one that is unplanned or unexpected. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To confront (someone or something) face to face. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "encourage",
+    "word": "encourage",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "To mentally support; to motivate, give courage, hope or spirit. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To spur on, strongly recommend. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To foster, give help or patronage. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "endin",
+    "word": "endin",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(organic chemistry) A toxic chlorinated polycyclic epoxide previously used as a pesticide and now considered a persistent organic pollutant. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "ending",
+    "word": "ending",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A termination or conclusion. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The last part of something. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(grammar) The last morpheme of a word, added to some base to make an inflected form (such as -s in \"dogs\"). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "endup",
+    "word": "endup",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "Senses relating to giving some quality or thing. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive, also figurative) Of a person or thing: to take on (a different form); to adopt, to assume. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To raise or rear (someone); to bring up; also, to educate or instruct (someone). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "enemy",
+    "word": "enemy",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "Someone who is hostile to, feels hatred towards, opposes the interests of, or intends injury to someone else. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A hostile force or nation; a fighting member of such a force or nation. "
+      },
+      {
+        "pos": "n",
+        "gloss": "Something harmful or threatening to another "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "energy",
+    "word": "energy",
+    "ipa_uk": "/ˈɛnəd͡ʒi/",
+    "ipa_us": "/ˈɛnɚd͡ʒi/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The impetus behind all motion and all activity."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The capacity to do work."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/energy-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "engage",
+    "word": "engage",
+    "ipa_uk": "/ɛnˈɡeɪdʒ/",
+    "ipa_us": "/ɛnˈɡeɪdʒ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "(heading) To interact socially."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(heading) To interact antagonistically."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engage-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "engaged",
+    "word": "engaged",
+    "ipa_uk": "/ɛnˈɡeɪdʒd/",
+    "ipa_us": "/ɛnˈɡeɪdʒd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "(heading) To interact socially."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(heading) To interact antagonistically."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Agreed to be married."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Busy or employed."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engaged-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "engine",
+    "word": "engine",
+    "ipa_uk": "/end͡ʒən/",
+    "ipa_us": "/ˈend͡ʒɘn/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A large construction used in warfare, such as a battering ram, catapult etc."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A tool; a utensil or implement."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To equip with an engine; said especially of steam vessels."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To assault with an engine."
+      }
+    ],
+    "examples": [
+      "Vessels are often built by one firm and engined by another."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engine-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "engineer",
+    "word": "engineer",
+    "ipa_uk": "/ˌɛnd͡ʒɪˈnɪə/",
+    "ipa_us": "/ˌɛnd͡ʒɪˈnɪɹ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person who is qualified or professionally engaged in any branch of engineering."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A title given to an engineer."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To design, construct or manage something as an engineer."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To alter or construct something by means of genetic engineering."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/engineer-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engineer-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "engineering",
+    "word": "engineering",
+    "ipa_uk": "/ˌen.dʒɪˈnɪə.ɹɪŋ/",
+    "ipa_us": "/ˌen.dʒɪˈnɪə.ɹɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To design, construct or manage something as an engineer."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To alter or construct something by means of genetic engineering."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The application of mathematics and the physical sciences to the needs of humanity and the development of technology."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The area aboard a ship where the engine is located."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engineering-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enjoy",
+    "word": "enjoy",
+    "ipa_uk": "/ənˈd͡ʒɔɪ/",
+    "ipa_us": "/ənˈd͡ʒɔɪ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To receive pleasure or satisfaction from something"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To have the use or benefit of something."
+      }
+    ],
+    "examples": [
+      "Enjoy your holidays!   I enjoy dancing.",
+      "I plan to go travelling while I still enjoy good health."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enjoy-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enjoyable",
+    "word": "enjoyable",
+    "ipa_uk": "/ɛnˈdʒɔɪ.jə.bəl/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Pleasant, capable of giving pleasure."
+      }
+    ],
+    "examples": [
+      "That was an enjoyable day; I had a lot of fun."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "enjoyment",
+    "word": "enjoyment",
+    "ipa_uk": "/ɛnˈdʒɔɪmənt/",
+    "ipa_us": "/ɛnˈdʒɔɪmənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The condition of enjoying anything."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An enjoyable state of mind."
+      }
+    ],
+    "examples": [
+      "Few activities better the enjoyment of a hearty meal eaten in good company."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enjoyment-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enormous",
+    "word": "enormous",
+    "ipa_uk": "/ɪˈnɔː(ɹ)məs/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Deviating from the norm; unusual, extraordinary."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Exceedingly wicked; atrocious or outrageous."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enormous-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enough",
+    "word": "enough",
+    "ipa_uk": "/iˈnʌf/",
+    "ipa_us": "/iˈnʌf/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "Sufficiently."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Fully; quite; used to express slight augmentation of the positive degree, and sometimes equivalent to very."
+      },
+      {
+        "pos": "pronoun",
+        "gloss": "A sufficient or adequate number, amount, etc."
+      },
+      {
+        "pos": "interjection",
+        "gloss": "Stop! Don't do that any more!"
+      }
+    ],
+    "examples": [
+      "Are you man enough to fight me?",
+      "He is ready enough to accept the offer."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enough-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enough-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enquiry",
+    "word": "enquiry",
+    "ipa_uk": "/ɛnˈkwaɪ.ɹi/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A question."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Search for truth, information or knowledge."
+      }
+    ],
+    "examples": [
+      "scientific enquiry"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enquiry-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enquiry-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "ensure",
+    "word": "ensure",
+    "ipa_uk": "/ɪnˈʃɔː/",
+    "ipa_us": "/ɪnˈʃɝ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To make a pledge to (someone); to promise, guarantee (someone of something); to assure."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make sure or certain of something (usually some future event or condition)."
+      }
+    ],
+    "examples": [
+      "I use an alarm clock to ensure that I get up on time."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "enter",
+    "word": "enter",
+    "ipa_uk": "/ˈɛntə(ɹ)/",
+    "ipa_us": "/ˈɛntɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The \"Enter\" key on a computer keyboard."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A stroke of the Enter key."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To go or come into an enclosed or partially enclosed space."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cause to go (into), or to be received (into); to put in; to insert; to cause to be admitted."
+      }
+    ],
+    "examples": [
+      "You should knock before you enter, unless you want to see me naked.",
+      "to enter a knife into a piece of wood;  to enter a boy at college, a horse for a race, etc."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enter-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enter-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "entertain",
+    "word": "entertain",
+    "ipa_uk": "/ˌɛntəˈteɪn/",
+    "ipa_us": "/ˌɛntɚˈteɪn/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Entertainment; pleasure."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Reception of a guest; welcome."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To amuse (someone); to engage the attention of agreeably."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To have someone over at one's home for a party or visit."
+      }
+    ],
+    "examples": [
+      "The motivational speaker not only instructed but also entertained the audience.",
+      "They enjoy entertaining a lot."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entertain-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "entertainer",
+    "word": "entertainer",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person who entertains others, esp. as a profession, as a singer, actor, presenter, dancer, musician, magician, comedian, etc."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Someone who puts on a show for the entertainment or enjoyment of others."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "entertaining",
+    "word": "entertaining",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To amuse (someone); to engage the attention of agreeably."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To have someone over at one's home for a party or visit."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Entertainment."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Very amusing; that entertains."
+      }
+    ],
+    "examples": [
+      "The motivational speaker not only instructed but also entertained the audience.",
+      "They enjoy entertaining a lot."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entertaining-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enthusiasm",
+    "word": "enthusiasm",
+    "ipa_uk": "/-θuː-/",
+    "ipa_us": "/-θuː-/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Possession by a god; divine inspiration or frenzy."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Intensity of feeling; excited interest or eagerness."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enthusiasm-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enthusiasm-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "enthusiastic",
+    "word": "enthusiastic",
+    "ipa_uk": "/ɪnˌθjuːzɪˈæstɪk/",
+    "ipa_us": "/ɪnˌθuːziˈæstɪk/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "With zealous fervor; excited, motivated."
+      }
+    ],
+    "examples": [
+      "an enthusiastic lover of art"
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "entire",
+    "word": "entire",
+    "ipa_uk": "/ənˈtaɪə/",
+    "ipa_us": "/ənˈtaɪɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The whole of something; the entirety."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An uncastrated horse; a stallion."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "(sometimes postpositive) Whole; complete."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having a smooth margin without any indentation."
+      }
+    ],
+    "examples": [
+      "We had the entire building to ourselves for the evening."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entire-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "entirely",
+    "word": "entirely",
+    "ipa_uk": "/ɪnˈtaɪəli/",
+    "ipa_us": "/ɪnˈtaɪɹli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "To the full or entire extent."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "To the exclusion of others."
+      }
+    ],
+    "examples": [
+      "It is entirely up to you where we go, as I’ll be happy with anywhere.",
+      "This part of the park is used entirely by the workers; everyone else will have to go to the other side."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entirely-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "entitle",
+    "word": "entitle",
+    "ipa_uk": "/ənˈtaɪtəl/",
+    "ipa_us": "/ənˈtaɪ.təl/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To give a title to."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To dignify by an honorary designation."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "entrance",
+    "word": "entrance",
+    "ipa_uk": "/ˈɛn.tɹəns/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The action of entering, or going in."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The act of taking possession, as of property, or of office."
+      }
+    ],
+    "examples": [
+      "Her entrance attracted no attention whatsoever.",
+      "the entrance of an heir upon his inheritance, or of a magistrate into office"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/entrance-1-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "entry",
+    "word": "entry",
+    "ipa_uk": "/ˈɛntɹi/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of entering."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Permission to enter."
+      }
+    ],
+    "examples": [
+      "Children are allowed entry only if accompanied by an adult."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/entry.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entry.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "envelope",
+    "word": "envelope",
+    "ipa_uk": "/ˈɒn.və.ləʊp/",
+    "ipa_us": "/ˈɑn.vəˌloʊp/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A paper or cardboard wrapper used to enclose small, flat items, especially letters, for mailing."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Something that envelops; a wrapping."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/envelope-1-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/envelope-1-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "environment",
+    "word": "environment",
+    "ipa_uk": "/-mɪnt/",
+    "ipa_us": "/-mɪnt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The surroundings of, and influences on, a particular item of interest."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The natural world or ecosystem."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/environment-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/environment-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "equal",
+    "word": "equal",
+    "ipa_uk": "/ˈiːkwəl/",
+    "ipa_us": "/ˈiːkwəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person or thing of equal status to others."
+      },
+      {
+        "pos": "noun",
+        "gloss": "State of being equal; equality."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To be equal to, to have the same value as; to correspond to."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make equivalent to; to cause to match."
+      }
+    ],
+    "examples": [
+      "This beer has no equal.",
+      "Two plus two equals four."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equal-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "equally",
+    "word": "equally",
+    "ipa_uk": "/ˈiːkwəli/",
+    "ipa_us": "/ˈiːkwəli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "(manner) In an equal manner; in equal shares or proportion; with equal and impartial justice; evenly"
+      },
+      {
+        "pos": "adverb",
+        "gloss": "(degree) In equal degree or extent; just as."
+      }
+    ],
+    "examples": [
+      "All citizens are equally taxed.",
+      "The gas stations are equally far from the highway."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equally-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "equipment",
+    "word": "equipment",
+    "ipa_uk": "/ɪˈkwɪpmənt/",
+    "ipa_us": "/ɪˈkwɪpmənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of equipping, or the state of being equipped, as for a voyage or expedition."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Whatever is used in equipping something or someone, for example things needed for an expedition or voyage."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equipment-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "equivalent",
+    "word": "equivalent",
+    "ipa_uk": "/ɪˈkwɪvələnt/",
+    "ipa_us": "/ɪˈkwɪvələnt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Anything that is virtually equal to something else, or has the same value, force, etc."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An equivalent weight."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make equivalent to; to equal."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Similar or identical in value, meaning or effect; virtually equal."
+      }
+    ],
+    "examples": [
+      "To burn calories, a thirty-minute jog is equivalent to a couple of hamburgers."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equivalent-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "error",
+    "word": "error",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(countable) A mistake; an accidental wrong action or a false statement not made deliberately. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(uncountable) The state, quality, or condition of being wrong. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(countable, uncountable) Sin; transgression. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "escape",
+    "word": "escape",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To get free; to free oneself. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To avoid (any unpleasant person or thing); to elude, get away from. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To avoid capture; to get away with something, avoid punishment. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "especially",
+    "word": "especially",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adv",
+        "gloss": "(focus) Particularly; to a greater extent than is normal. "
+      },
+      {
+        "pos": "adv",
+        "gloss": "(focus) Used to place greater emphasis upon someone or something. "
+      },
+      {
+        "pos": "adv",
+        "gloss": "(manner) In a special manner; specially. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "essay",
+    "word": "essay",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(publishing) A written composition of moderate length, exploring a particular issue or subject. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(dated, transitive) To attempt or try. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(now rare) An attempt. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "essential",
+    "word": "essential",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Necessary. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Very important; of high importance. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A necessary ingredient. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "essentially",
+    "word": "essentially",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adv",
+        "gloss": "in essence "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "establish",
+    "word": "establish",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To form; to found; to institute; to set up in business. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To appoint or adopt, as officers, laws, regulations, guidelines, etc.; to enact; to ordain. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To make stable or firm; to confirm. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "estate",
+    "word": "estate",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "The collective property and liabilities of someone, especially a deceased person. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(law) The nature and extent of a person's interest in, or ownership of, land. "
+      },
+      {
+        "pos": "n",
+        "gloss": "An (especially extensive) area of land, under a single ownership. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "estimate",
+    "word": "estimate",
+    "ipa_uk": "/ˈɛstɨmɨt/",
+    "ipa_us": "/ˈɛstɨmɨt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A rough calculation or assessment of the value, size, or cost of something."
+      },
+      {
+        "pos": "noun",
+        "gloss": "(construction and business) A document (or verbal notification) specifying how much a job is likely to cost."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To calculate roughly, often from imperfect data."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To judge and form an opinion of the value of, from imperfect data."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/estimate-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "evening",
+    "word": "evening",
+    "ipa_uk": "/ˈivnɪŋ/",
+    "ipa_us": "/ˈivnɪŋ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The time of the day between dusk and night, when it gets dark."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The time of the day between the approximate time of midwinter dusk and midnight (compare afternoon); the period after the end of regular office working hours."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/evening-1-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "event",
+    "word": "event",
+    "ipa_uk": "/əˈvɛnt/",
+    "ipa_us": "/əˈvɛnt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An occurrence; something that happens."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A prearranged social activity (function, etc.)"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To occur, take place."
+      }
+    ],
+    "examples": [
+      "I went to an event in San Francisco last week."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/event-1-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "eventually",
+    "word": "eventually",
+    "ipa_uk": "/ɪ.ˈvɛn.tjʊ.li/",
+    "ipa_us": "/ɪ.ˈvɛn.t͡ʃu.li/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In the end; at some later time, especially after a long time, a series of problems, struggles, delays or setbacks."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "(of a sequence) For some tail; for all terms beyond some term; with only finitely many exceptions."
+      }
+    ],
+    "examples": [
+      "Eventually, all prime numbers are odd."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eventually-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "every",
+    "word": "every",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A surname. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "everybody",
+    "word": "everybody",
+    "ipa_uk": "/ˈɛvɹibɒdi/",
+    "ipa_us": "/ˈɛvɹibɑdi/",
+    "defs": [
+      {
+        "pos": "pronoun",
+        "gloss": "All people."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/everybody-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everybody-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "everyone",
+    "word": "everyone",
+    "ipa_uk": "/ˈɛv.ɹi.wʌn/",
+    "ipa_us": "/ˈɛv.ɹi.wʌn/",
+    "defs": [
+      {
+        "pos": "pronoun",
+        "gloss": "Every person."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everyone-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "everything",
+    "word": "everything",
+    "ipa_uk": "/ˈɛvɹiθɪŋ/",
+    "ipa_us": "/ˈɛvɹiθɪŋ/",
+    "defs": [
+      {
+        "pos": "pronoun",
+        "gloss": "All the things under discussion."
+      },
+      {
+        "pos": "pronoun",
+        "gloss": "Many or most things."
+      }
+    ],
+    "examples": [
+      "I checked the list again and everything is done.",
+      "A:What do you want to do at the amusement park?\nB:Everything!"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everything-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "everywhere",
+    "word": "everywhere",
+    "ipa_uk": "/ɛv.ɹi.(h)weə(ɹ)/",
+    "ipa_us": "/ɛv.ɹi.(h)wɛɹ/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In or to all locations under discussion."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "In or to a few or more locations."
+      }
+    ],
+    "examples": [
+      "He delivers the mail everywhere on this street.",
+      "I've looked everywhere in the house and still can't find my glasses."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everywhere-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "evidence",
+    "word": "evidence",
+    "ipa_uk": "[ˈɛvəɾəns]",
+    "ipa_us": "[ˈɛvəɾəns]",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Facts or observations presented in support of an assertion."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Anything admitted by a court to prove or disprove alleged matters of fact in a trial."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To provide evidence for, or suggest the truth of."
+      }
+    ],
+    "examples": [
+      "There is no evidence that anyone was here earlier.",
+      "She was furious, as evidenced by her slamming the door."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/evidence-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exact",
+    "word": "exact",
+    "ipa_uk": "/ɪɡˈzækt/",
+    "ipa_us": "/ɪɡˈzækt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To demand and enforce the payment or performance of, sometimes in a forcible or imperious way."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make desirable or necessary."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Precisely agreeing with a standard, a fact, or the truth; perfectly conforming; neither exceeding nor falling short in any respect."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Habitually careful to agree with a standard, a rule, or a promise; accurate; methodical; punctual."
+      }
+    ],
+    "examples": [
+      "to exact tribute, fees, or obedience from someone",
+      "He paid the exact debt."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exact-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exactly",
+    "word": "exactly",
+    "ipa_uk": "/ɪɡˈzæk(t)li/",
+    "ipa_us": "/ɪɡˈzæk(t)li/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "(manner) without approximation; precisely."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "(focus) Used to provide emphasis."
+      },
+      {
+        "pos": "interjection",
+        "gloss": "Signifies agreement or recognition."
+      }
+    ],
+    "examples": [
+      "He divided the coins exactly in half.",
+      "He did it that way exactly to prove the point."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exactly-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exaggerate",
+    "word": "exaggerate",
+    "ipa_uk": "/ɛɡˈzæ.dʒə.ɹeɪt/",
+    "ipa_us": "/ɛɡˈzæ.dʒə.ɹeɪt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To overstate, to describe more than is fact."
+      }
+    ],
+    "examples": [
+      "He said he'd slept with hundreds of girls, but I know he's exaggerating. The real number is about ten."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exaggerate-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exaggerated",
+    "word": "exaggerated",
+    "ipa_uk": "/ɛɡ-/",
+    "ipa_us": "/ɛɡ-/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To overstate, to describe more than is fact."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "That has been described as greater than it actually is; abnormally increased or enlarged."
+      }
+    ],
+    "examples": [
+      "He said he'd slept with hundreds of girls, but I know he's exaggerating. The real number is about ten."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exaggerated-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "examination",
+    "word": "examination",
+    "ipa_uk": "/ɪɡˌzæmɪˈneɪʃən/",
+    "ipa_us": "/ɪɡˌzæmɪˈneɪʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of examining."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Particularly, an inspection by a medical professional to establish the extent and nature of any sickness or injury."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/examination-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "examine",
+    "word": "examine",
+    "ipa_uk": "/ɪɡˈzæmɪn/",
+    "ipa_us": "/ɪɡˈzæmɪn/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To observe or inspect carefully or critically"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To check the health or condition of something or someone"
+      }
+    ],
+    "examples": [
+      "He examined the crime scene for clues.",
+      "The doctor examined the patient."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/examine-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "example",
+    "word": "example",
+    "ipa_uk": "/əɡˈzæmpl̩/",
+    "ipa_us": "/ɘɡˈzɐːmpɯ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Something that is representative of all such things in a group."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Something that serves to illustrate or explain a rule."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To be illustrated or exemplified (by)."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/example-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "excellent",
+    "word": "excellent",
+    "ipa_uk": "/ˈɛksələnt/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Having excelled, having surpassed."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of higher or the highest quality; splendid."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Excellently."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excellent-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "except",
+    "word": "except",
+    "ipa_uk": "/ɪkˈsɛpt/",
+    "ipa_us": "/ɛkˈsɛpt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To exclude; to specify as being an exception."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To take exception, to object (to or against)."
+      },
+      {
+        "pos": "preposition",
+        "gloss": "With the exception of; but."
+      },
+      {
+        "pos": "conjunction",
+        "gloss": "With the exception (that); used to introduce a clause, phrase or adverb forming an exception or qualification to something previously stated."
+      }
+    ],
+    "examples": [
+      "to except to a witness or his testimony",
+      "There was nothing in the cupboard except a tin of beans."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/except-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/except-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exception",
+    "word": "exception",
+    "ipa_uk": "/əkˈsɛpʃən/",
+    "ipa_us": "/əkˈsɛpʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of excepting or excluding; exclusion; restriction by taking out something which would otherwise be included, as in a class, statement, rule."
+      },
+      {
+        "pos": "noun",
+        "gloss": "That which is excepted or taken out from others; a person, thing, or case, specified as distinct, or not included."
+      }
+    ],
+    "examples": [
+      "That rule is usually true, but there are a few exceptions."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exception-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exchange",
+    "word": "exchange",
+    "ipa_uk": "/ɛksˈtʃeɪndʒ/",
+    "ipa_us": "/ɛksˈtʃeɪndʒ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An act of exchanging or trading."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A place for conducting trading."
+      }
+    ],
+    "examples": [
+      "All in all, it was an even exchange.",
+      "The stock exchange is open for trading."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exchange-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "excite",
+    "word": "excite",
+    "ipa_uk": "/ɪkˈsaɪt/",
+    "ipa_us": "/ɪkˈsaɪt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To stir the emotions of."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To arouse or bring out (e.g. feelings); to stimulate."
+      }
+    ],
+    "examples": [
+      "The fireworks which opened the festivities excited anyone present.",
+      "Favoritism tends to excite jealousy in the ones not being favored."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excite-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "excited",
+    "word": "excited",
+    "ipa_uk": "/ɪkˈsaɪtɪd/",
+    "ipa_us": "/ɪkˈsaɪtɪd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To stir the emotions of."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To arouse or bring out (e.g. feelings); to stimulate."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having great enthusiasm."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Being in a state of higher energy."
+      }
+    ],
+    "examples": [
+      "The fireworks which opened the festivities excited anyone present.",
+      "Favoritism tends to excite jealousy in the ones not being favored."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excited-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "excitement",
+    "word": "excitement",
+    "ipa_uk": "/ɪkˈsaɪtmənt/",
+    "ipa_us": "/ɪkˈsaɪtmənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The state of being excited (emotionally aroused)."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Something that excites."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/excitement-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excitement-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exciting",
+    "word": "exciting",
+    "ipa_uk": "/ɪkˈsaɪtɪŋ/",
+    "ipa_us": "/ɪkˈsaɪtɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To stir the emotions of."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To arouse or bring out (e.g. feelings); to stimulate."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The process of something becoming excited; excitation."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Creating or producing excitement"
+      }
+    ],
+    "examples": [
+      "The fireworks which opened the festivities excited anyone present.",
+      "Favoritism tends to excite jealousy in the ones not being favored."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exciting-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exclude",
+    "word": "exclude",
+    "ipa_uk": "/ɪksˈkluːd/",
+    "ipa_us": "/ɪksˈkluːd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To bar (someone) from entering; to keep out."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To expel; to put out."
+      }
+    ],
+    "examples": [
+      "to exclude young animals from the womb or from eggs"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exclude-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "excluding",
+    "word": "excluding",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To bar (someone) from entering; to keep out."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To expel; to put out."
+      },
+      {
+        "pos": "preposition",
+        "gloss": "To the exclusion of; not including"
+      }
+    ],
+    "examples": [
+      "to exclude young animals from the womb or from eggs",
+      "Our lucky free draw winner will be treated to dinner, bed and breakfast, but the holiday must be taken before December, 1991 (subject to availability and excluding bank holidays)."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "excuse",
+    "word": "excuse",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Explanation designed to avoid or alleviate guilt or negative judgment; a plea offered in extenuation of a fault."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A defense to a criminal or civil charge wherein the accused party admits to doing acts for which legal consequences would normally be appropriate, but asserts that special circumstances relieve that party of culpability for having done those acts."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To forgive; to pardon."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To allow to leave, or release from any obligation."
+      }
+    ],
+    "examples": [
+      "Tell me why you were late – and I don't want to hear any excuses!",
+      "I excused him his transgressions."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "executive",
+    "word": "executive",
+    "ipa_uk": "/ɛɡˈzɛkjʊtɪv/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A chief officer or administrator, especially one who can make significant decisions on their own authority."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The branch of government that is responsible for enforcing laws and judicial decisions, and for the day-to-day administration of the state."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Designed or fitted for execution, or carrying into effect."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of, pertaining to, or having responsibility for the day-to-day running of an organisation, business, country, etc."
+      }
+    ],
+    "examples": [
+      "an executive officer"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/executive-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "exercise",
+    "word": "exercise",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(countable, uncountable) Activity intended to improve physical, or sometimes mental, strength and fitness. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To perform physical activity for health or training. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To exert for the sake of training or improvement; to practice in order to develop. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "exhibit",
+    "word": "exhibit",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To display or show (something) for others to see, especially at an exhibition or contest. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To demonstrate. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To put on a public display. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "exhibition",
+    "word": "exhibition",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A large-scale public showing of objects or products. "
+      },
+      {
+        "pos": "n",
+        "gloss": "An instance of exhibiting, or something exhibited. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A demonstration of personal skill or feelings. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "exist",
+    "word": "exist",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(intransitive, stative) to be; have existence; have being or reality "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "existence",
+    "word": "existence",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(Ontology) The state of being, existing, or occurring; beinghood. "
+      },
+      {
+        "pos": "n",
+        "gloss": "Empirical reality; the substance of the physical universe. (Dictionary of Philosophy; 1968) "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "expand",
+    "word": "expand",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To increase the extent, number, volume or scope of (something). "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To change (something) from a smaller form or size to a larger one; to spread out or lay open. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To change or grow from smaller to larger in form, number, or size. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "expect",
+    "word": "expect",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(ambitransitive) To predict or believe that something will happen "
+      },
+      {
+        "pos": "v",
+        "gloss": "To consider obligatory or required. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To consider reasonably due. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "expectation",
+    "word": "expectation",
+    "ipa_uk": "/ɛkspɛkˈteɪʃən/",
+    "ipa_us": "/ɛkspɛkˈteɪʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act or state of expecting or looking forward to an event as about to happen."
+      },
+      {
+        "pos": "noun",
+        "gloss": "That which is expected or looked for."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expectation-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "expected",
+    "word": "expected",
+    "ipa_uk": "/ɪksˈpɛktɪd/",
+    "ipa_us": "/ɪksˈpɛktɪd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To predict or believe that something will happen"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To consider obligatory or required."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Anticipated; thought to be about to arrive or occur"
+      }
+    ],
+    "examples": [
+      "He never expected to be discovered.",
+      "The expected storm never arrived."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expected-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "expense",
+    "word": "expense",
+    "ipa_uk": "/ɪkˈspɛns/",
+    "ipa_us": "/ɪkˈspɛns/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A spending or consuming, often a disbursement of funds."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The elimination or consumption of something, sometimes with the notion of loss or damage to the thing eliminated."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To charge a cost against an expense account; to bill something to the company for which one works."
+      }
+    ],
+    "examples": [
+      "Buying the car was a big expense, but will be worth it in the long run.",
+      "Jones reached the final at the expense of Smith, who couldn't beat him."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expense-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "expensive",
+    "word": "expensive",
+    "ipa_uk": "/ɛkˈspɛnsɪv/",
+    "ipa_us": "/ɛkˈspɛnsɪv/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Given to expending a lot of money; profligate, lavish."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having a high price or cost."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/expensive-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expensive-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "experience",
+    "word": "experience",
+    "ipa_uk": "/ɪkˈspɪə.ɹɪəns/",
+    "ipa_us": "/ɪkˈspɪɹ.i.əns/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The effect upon the judgment or feelings produced by any event, whether witnessed or participated in; personal and direct impressions as contrasted with description or fancies; personal acquaintance; actual enjoyment or suffering."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An activity one has performed."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To observe certain events; undergo a certain feeling or process; or perform certain actions that may alter one or contribute to one's knowledge, opinions, or skills."
+      }
+    ],
+    "examples": [
+      "It was an experience he would not soon forget."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/experience-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experience-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "experienced",
+    "word": "experienced",
+    "ipa_uk": "/ɪkˈspɪə.ɹɪənst/",
+    "ipa_us": "/ɪkˈspɪɹ.i.ənst/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To observe certain events; undergo a certain feeling or process; or perform certain actions that may alter one or contribute to one's knowledge, opinions, or skills."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having experience and skill in a subject."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Experient."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experienced-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "experiment",
+    "word": "experiment",
+    "ipa_uk": "/ɛk.ˈspɛ.ɹɪ.mənt/",
+    "ipa_us": "/ɪk.ˈspɛɹ.ə.mənt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A test under controlled conditions made to either demonstrate a known truth, examine the validity of a hypothesis, or determine the efficacy of something previously untried."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Experience, practical familiarity with something."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To conduct an experiment."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To experience; to feel; to perceive; to detect."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experiment-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "expert",
+    "word": "expert",
+    "ipa_uk": "/ˈɛkspəːt/",
+    "ipa_us": "/ˈɛkspɚt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person with extensive knowledge or ability in a given subject."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A player ranking just below master."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Extraordinarily capable or knowledgeable."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Characteristic of an expert."
+      }
+    ],
+    "examples": [
+      "We called in several experts on the subject, but they couldn't reach an agreement.",
+      "I am expert at making a simple situation complex."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expert-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "explain",
+    "word": "explain",
+    "ipa_uk": "/ɛkˈspleɪn/",
+    "ipa_us": "/ɛkˈspleɪn/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To make plain, manifest, or intelligible; to clear of obscurity; to illustrate the meaning of."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To give a valid excuse for past behavior."
+      }
+    ],
+    "examples": [
+      "To explain a chapter of the Bible."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explain-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "explanation",
+    "word": "explanation",
+    "ipa_uk": "/ˌɛkspləˈneɪʃən/",
+    "ipa_us": "/ˌɛkspləˈneɪʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act or process of explaining."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Something that explains, makes understandable."
+      }
+    ],
+    "examples": [
+      "The explanation was long and drawn-out.",
+      "An explanation for the UFO sightings was easily found."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explanation-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "explode",
+    "word": "explode",
+    "ipa_uk": "/ɪkˈspləʊd/",
+    "ipa_us": "/ɪkˈsploʊd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To destroy with an explosion."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To destroy violently or abruptly."
+      }
+    ],
+    "examples": [
+      "The assassin exploded the car by means of a car bomb.",
+      "They sought to explode the myth."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explode-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "explore",
+    "word": "explore",
+    "ipa_uk": "/ɪkˈsplɔː/",
+    "ipa_us": "/ɪkˈsplɔɹ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An exploration; a tour of a place to see what it is like."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To seek for something or after someone."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To examine or investigate something systematically."
+      }
+    ],
+    "examples": [
+      "The committee has been exploring alternative solutions to the problem at hand."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explore-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "explosion",
+    "word": "explosion",
+    "ipa_uk": "/ɪkˈspləʊ.ʒən/",
+    "ipa_us": "/ɛkˈsploʊ.ʒən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A violent release of energy (sometimes mechanical, nuclear, or chemical.)"
+      },
+      {
+        "pos": "noun",
+        "gloss": "A bursting due to pressure."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explosion-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "export",
+    "word": "export",
+    "ipa_uk": "/ˈɛks.pɔːt/",
+    "ipa_us": "/ˈɛks.pɔɹt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Something that is exported"
+      },
+      {
+        "pos": "noun",
+        "gloss": "The act of exporting"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To carry away"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To sell (goods) to a foreign country"
+      }
+    ],
+    "examples": [
+      "Oil is the main export of Saudi Arabia.",
+      "The export of fish is forbidden in this country."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/export-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "expose",
+    "word": "expose",
+    "ipa_uk": "/ɪkˈspəʊz/",
+    "ipa_us": "/ɛkˈspoʊz/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To reveal, uncover, make visible, bring to light, introduce to."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To subject photographic film to light thereby recording an image."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expose-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "express",
+    "word": "express",
+    "ipa_uk": "/ɛk.ˈspɹɛs/",
+    "ipa_us": "/ɛk.ˈspɹɛs/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A mode of transportation, often a train, that travels quickly or directly."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A service that allows mail or money to be sent rapidly from one destination to another."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Moving or operating quickly, as a train not making local stops."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Specific or precise; directly and distinctly stated; not merely implied."
+      }
+    ],
+    "examples": [
+      "I took the express into town.",
+      "I gave him express instructions not to begin until I arrived, but he ignored me."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/express-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "expression",
+    "word": "expression",
+    "ipa_uk": "/ɪkˈspɹɛʃ.ən/",
+    "ipa_us": "/ɪkˈspɹɛʃ.ən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The action of expressing thoughts, ideas, feelings, etc."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A particular way of phrasing an idea."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expression-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "extend",
+    "word": "extend",
+    "ipa_uk": "/ɛkˈstɛnd/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To increase in extent."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To possess a certain extent; to cover an amount of space."
+      }
+    ],
+    "examples": [
+      "The desert extended for miles in all directions."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "extension",
+    "word": "extension",
+    "ipa_uk": "/ɪkˈstɛnʃən/",
+    "ipa_us": "/ɪkˈstɛnʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of extending; a stretching out; enlargement in length or breadth; an increase"
+      },
+      {
+        "pos": "noun",
+        "gloss": "The state of being extended"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/extension-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "extensive",
+    "word": "extensive",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Having a great extent; covering a large area; vast. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "(figurative) Considerable in amount. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Serving to extend or lengthen; characterized by extension. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "extent",
+    "word": "extent",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A range of values or locations. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The space, area, volume, point, or abstract location, to which something extends. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(computing) A contiguous area of storage in a file system. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "extra",
+    "word": "extra",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "(not comparable) Beyond what is due, usual, expected, or necessary; extraneous; additional; supernumerary. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "(not comparable, dated) Extraordinarily good; superior. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "(comparable, slang) Over the top; going beyond what is normal or appropriate, often in a dramatic manner. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "extreme",
+    "word": "extreme",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "In the greatest or highest degree; intense. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Excessive, or far beyond the norm. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Drastic, or of great severity. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "extremely",
+    "word": "extremely",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adv",
+        "gloss": "(degree) To an extreme degree. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "faceupto",
+    "word": "faceupto",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "To confront a condition or situation, typically one that is unpleasant or uncomfortable. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "facility",
+    "word": "facility",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "The physical means or contrivances to make something (especially a public service) possible; the required equipment, infrastructure, location etc. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A building or campus specially designed for a specific purpose, such as incarceration, military use, or scientific experimentation. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The fact of being easy, or easily done; absence of difficulty; simplicity. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "factor",
+    "word": "factor",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "One of the elements, circumstances, or influences which contribute to produce a result. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(mathematics) Any of various objects multiplied together to form some whole. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(economics) A resource used in the production of goods or services, a factor of production. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "factory",
+    "word": "factory",
+    "ipa_uk": "/ˈfæktəɹi/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A trading establishment, especially set up by merchants working in a foreign country."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The position or state of being a factor."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "(of a configuration, part, etc.) Having come from the factory in the state it is currently in; original, stock."
+      }
+    ],
+    "examples": [
+      "See how there's another layer of metal there? That's not factory."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/factory-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "failure",
+    "word": "failure",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "State or condition of not meeting a desirable or intended objective, opposite of success. "
+      },
+      {
+        "pos": "n",
+        "gloss": "An object, person or endeavour in a state of failure, has failed at something or incapable of success. "
+      },
+      {
+        "pos": "n",
+        "gloss": "Termination of the ability of an item to perform its required function; breakdown. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "faint",
+    "word": "faint",
+    "ipa_uk": "/feɪnt/",
+    "ipa_us": "/feɪnt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of fainting, syncope."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The state of one who has fainted; a swoon."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "(of a being) Lacking strength; weak; languid; inclined to lose consciousness"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Lacking courage, spirit, or energy; cowardly; dejected"
+      }
+    ],
+    "examples": [
+      "She suffered another faint.",
+      "I felt faint after my fifth gin and tonic."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faint-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "faintly",
+    "word": "faintly",
+    "ipa_uk": "/ˈfeɪntli/",
+    "ipa_us": "/ˈfeɪntli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In a faint manner; very quietly or lightly."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faintly-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fairly",
+    "word": "fairly",
+    "ipa_uk": "/ˈfɛə(ɹ).li/",
+    "ipa_us": "/ˈfɛɹ.li/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "(manner) In a fair manner; fair; not biased or skewed or favouring a certain party"
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Favorably; auspiciously; commodiously."
+      }
+    ],
+    "examples": [
+      "A jury is expected to ensure that the accused is fairly judged.",
+      "a town fairly situated for foreign trade"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fairly-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "faith",
+    "word": "faith",
+    "ipa_uk": "/feɪθ/",
+    "ipa_us": "/feɪθ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The process of forming or understanding abstractions, ideas, or beliefs, without empirical evidence, experience or observation."
+      }
+    ],
+    "examples": [
+      "I have faith in the goodness of my fellow man.",
+      "I have faith in the healing power of crystals."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faith-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "faithful",
+    "word": "faithful",
+    "ipa_uk": "/ˈfeɪθ.fəl/",
+    "ipa_us": "/ˈfeɪθ.fəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "(in the plural) The practicing members of a religion or followers of a cause."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Someone or something that is faithful or reliable."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Loyal; adhering firmly to person or cause."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having faith."
+      }
+    ],
+    "examples": [
+      "The faithful pray five times a day.",
+      "My dog is a very faithful dog: he doesn't like to be petted by anybody else."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faithful-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "faithfully",
+    "word": "faithfully",
+    "ipa_uk": "/ˈfeɪθfəli/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In a faithful manner."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "A conventional formula for ending a letter, used when the salutation addresses the person for whom the letter is intended using an honorific."
+      }
+    ],
+    "examples": [
+      "I have been faithfully married for the past twenty years."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "false",
+    "word": "false",
+    "ipa_uk": "/fɒls/",
+    "ipa_us": "/fɑls/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One of two options on a true-or-false test."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Untrue, not factual, factually incorrect."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Based on factually incorrect premises."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "In a dishonest and disloyal way; falsely."
+      }
+    ],
+    "examples": [
+      "The student received a failing grade for circling every true and false on her quiz.",
+      "false legislation, false punishment"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/false-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/false-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "familiar",
+    "word": "familiar",
+    "ipa_uk": "/fəˈmɪl.i.ə/",
+    "ipa_us": "/fəˈmɪl.i.ɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An attendant spirit, often in animal or demon form."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A member of one's family or household."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Known to one, or generally known; commonplace."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Acquainted."
+      }
+    ],
+    "examples": [
+      "The witch’s familiar was a black cat.",
+      "there’s a familiar face; that tune sounds familiar"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/familiar-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "family",
+    "word": "family",
+    "ipa_uk": "/ˈfɛm(ɘ)li/",
+    "ipa_us": "/ˈfæm(ɪ)li/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A group of people who are closely related to one another (by blood, marriage or adoption); kin; for example, a set of parents and their children; an immediate family."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An extended family; a group of people who are related to one another by blood or marriage."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Suitable for children and adults."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Conservative, traditional."
+      }
+    ],
+    "examples": [
+      "Our family lives in town.",
+      "1915, William T. Groves, A History and Genealogy of the Groves Family in America"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/family-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/family-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "famous",
+    "word": "famous",
+    "ipa_uk": "/ˈfeɪməs/",
+    "ipa_us": "/ˈfeɪməs/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To make famous; to bring renown to."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Well known."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "In the public eye."
+      }
+    ],
+    "examples": [
+      "Some people are only famous within their city."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/famous-us.ogg",
+    "cefr": "B2"
+  },
+  {
+    "id": "fancy",
+    "word": "fancy",
+    "ipa_uk": "/ˈfæn.si/",
+    "ipa_us": "/ˈfæn.si/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The imagination."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An image or representation of anything formed in the mind."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Decorative."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Of a superior grade."
+      }
+    ],
+    "examples": [
+      "This is a fancy shawl.",
+      "This box contains bottles of the fancy grade of jelly."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fancy-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "farmer",
+    "word": "farmer",
+    "ipa_uk": "/fɑːmə/",
+    "ipa_us": "/fɑɹmɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person who works the land and/or who keeps livestock, especially on a farm."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Agent noun of farm; someone or something that farms."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/farmer-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farmer-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "farming",
+    "word": "farming",
+    "ipa_uk": "/ˈfɑːmɪŋ/",
+    "ipa_us": "/ˈfɑɹmɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To work on a farm, especially in the growing and harvesting of crops."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To devote (land) to farming."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cleanse; clean out; put in order; empty; empty out"
+      },
+      {
+        "pos": "noun",
+        "gloss": "The business of cultivating land, raising stocks etc."
+      }
+    ],
+    "examples": [
+      "Farm out the stable and pigsty."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farming-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "farther",
+    "word": "farther",
+    "ipa_uk": "/ˈfɑːðə/",
+    "ipa_us": "/ˈfɑɹðɚ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To help forward; to assist."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To encourage growth; to support progress or growth of something; to promote."
+      }
+    ],
+    "examples": [
+      "Further the economy."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farther-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "farthest",
+    "word": "farthest",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Alternative form of furthest. (See also usage notes at further.) [superlative form of far: most far] "
+      },
+      {
+        "pos": "adv",
+        "gloss": "Alternative form of furthest. (See also usage notes at further.) [superlative form of far: most far] "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fashion",
+    "word": "fashion",
+    "ipa_uk": "/ˈfæʃən/",
+    "ipa_us": "/ˈfæʃən/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A current (constantly changing) trend, favored for frivolous rather than practical, logical, or intellectual reasons."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Popular trends."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make, build or construct, especially in a crude or improvised way."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make in a standard manner; to work."
+      }
+    ],
+    "examples": [
+      "Check out the latest in fashion."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fashion-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fashionable",
+    "word": "fashionable",
+    "ipa_uk": "/ˈfæʃənəbl̩/",
+    "ipa_us": "/ˈfæʃənəbl̩/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A fashionable person; a fop"
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Characteristic of or influenced by a current popular trend or style."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Established or favoured by custom or use; current; prevailing at a particular time."
+      }
+    ],
+    "examples": [
+      "a fashionable dress; a fashionable man",
+      "the fashionable philosophy; fashionable opinions"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fashionable-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fasten",
+    "word": "fasten",
+    "ipa_uk": "/ˈfɑːsn̩/",
+    "ipa_us": "/ˈfæsn̩/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To attach or connect in a secure manner."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cause to take close effect; to make to tell; to land."
+      }
+    ],
+    "examples": [
+      "Can you fasten these boards together with some nails?",
+      "to fasten a blow"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fasten-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "father",
+    "word": "father",
+    "ipa_uk": "/ˈfaːðə/",
+    "ipa_us": "/ˈfɑːðə(ɹ)/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A (generally human) male who begets a child."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A male ancestor more remote than a parent; a progenitor; especially, a first ancestor."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To be a father to; to sire."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To give rise to."
+      }
+    ],
+    "examples": [
+      "My father was a strong influence on me."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/father-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/father-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "faucet",
+    "word": "faucet",
+    "ipa_uk": "/ˈfɔːsɪt/",
+    "ipa_us": "/ˈfɔsɪt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An exposed plumbing fitting; a tap or spigot; a regulator for controlling the flow of a liquid from a reservoir."
+      },
+      {
+        "pos": "noun",
+        "gloss": "(game development) One or several systems that inject currency into the game's economy, thus controlling or preventing inflation"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faucet-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fault",
+    "word": "fault",
+    "ipa_uk": "/fɒlt/",
+    "ipa_us": "/fɔlt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A defect; something that detracts from perfection."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A mistake or error."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To criticize, blame or find fault with something or someone."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To fracture."
+      }
+    ],
+    "examples": [
+      "No! This is my fault, not yours."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/fault-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "favour",
+    "word": "favour",
+    "ipa_uk": "/ˈfeɪ.və/",
+    "ipa_us": "/ˈfeɪ.vɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A kind or helpful deed; an instance of voluntarily assisting (someone)."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Goodwill; benevolent regard."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To look upon fondly; to prefer."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To encourage, conduce to"
+      }
+    ],
+    "examples": [
+      "He did me a favor when he took the time to drive me home.",
+      "She enjoyed the queen's favor."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/favour-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "favourite",
+    "word": "favourite",
+    "ipa_uk": "/ˈfeɪv.ɹɪt/",
+    "ipa_us": "/ˈfeɪv.ɹɪt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A person or thing who enjoys special regard or favour."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A person who is preferred or trusted above all others."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To favour."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To bookmark."
+      }
+    ],
+    "examples": [
+      "The teacher's favourite always went first.",
+      "This is my second favourite occupation."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/favourite-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/favourite-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "feather",
+    "word": "feather",
+    "ipa_uk": "/ˈfɛð.ə(ɹ)/",
+    "ipa_us": "/ˈfɛð.ɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A branching, hair-like structure that grows on the bodies of birds, used for flight, swimming, protection and display."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Long hair on the lower legs of a dog or horse, especially a draft horse, notably the Clydesdale breed. Narrowly only the rear hair."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cover or furnish with feathers."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To arrange in the manner or appearance of feathers."
+      }
+    ],
+    "examples": [
+      "The stylist feathered my hair."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feather-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "feature",
+    "word": "feature",
+    "ipa_uk": "/ˈfiːtʃə/",
+    "ipa_us": "/ˈfitʃɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One's structure or make-up: form, shape, bodily proportions."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An important or main item."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To ascribe the greatest importance to something within a certain context."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To star, to contain."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feature-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "february",
+    "word": "february",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "The short month following January and preceding March in the Roman, Julian, and Gregorian calendars, used in all three calendars for intercalation or addition of leap days. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(rare) A female given name transferred from the month name [in turn from English]. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "federal",
+    "word": "federal",
+    "ipa_uk": "/ˈfɛdəɹəl/",
+    "ipa_us": "/ˈfɛdəɹəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A law-enforcement official of the FBI; a federal agent."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A supporter of federation."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Pertaining to a league or treaty; derived from an agreement or covenant between parties, especially between nations."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Pertaining to the national government level, as opposed to state, provincial, county, city, or town."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/federal-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "feeling",
+    "word": "feeling",
+    "ipa_uk": "/ˈfiːlɪŋ/",
+    "ipa_us": "/ˈfilɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "(heading) To use or experience the sense of touch."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(heading) To sense or think emotionally or judgmentally."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Sensation, particularly through the skin."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Emotion; impression."
+      }
+    ],
+    "examples": [
+      "The wool on my arm produced a strange feeling.",
+      "The house gave me a feeling of dread."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/feeling-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feeling-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fellow",
+    "word": "fellow",
+    "ipa_uk": "/ˈfɛləʊ/",
+    "ipa_us": "/ˈfɛloʊ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A colleague or partner."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A companion; a comrade."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To suit with; to pair with; to match."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A person who was a fellow attendee at one's school."
+      }
+    ],
+    "examples": [
+      "I've lost touch with all my old schoolmates: I only see them at class reunions."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fellow-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "female",
+    "word": "female",
+    "ipa_uk": "/ˈfiː.meɪl/",
+    "ipa_us": "/ˈfiː.meɪl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One of the female (feminine) sex or gender."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Belonging to the sex which typically produces eggs (ova), or to the gender which is typically associated with it."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Characteristic of this sex/gender. (Compare feminine, womanly.)"
+      }
+    ],
+    "examples": [
+      "female authors, the leading male and female artists, a female bird cooing at a male, intersex female patients, a trans female vlogger",
+      "stereotypically female pastimes, an insect with typically female coloration"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/female-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fence",
+    "word": "fence",
+    "ipa_uk": "/fɛns/",
+    "ipa_us": "/fɛns/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A thin artificial barrier that separates two pieces of land or a house perimeter."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Someone who hides or buys and sells stolen goods, a criminal middleman for transactions of stolen goods."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To enclose, contain or separate by building fence."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To defend or guard."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fence-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "festival",
+    "word": "festival",
+    "ipa_uk": "/ˈfɛstəvəl/",
+    "ipa_us": "/ˈfɛstəvəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An event or community gathering, usually staged by a local community, which centers on some theme, sometimes on some unique aspect of the community."
+      },
+      {
+        "pos": "noun",
+        "gloss": "In mythology, a set of celebrations in the honour of a god."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Pertaining to a feast or feast-day. (Now only as the noun used attributively.)"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/festival-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fetch",
+    "word": "fetch",
+    "ipa_uk": "/fɛtʃ/",
+    "ipa_us": "/fɛtʃ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An act of fetching, of bringing something from a distance."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The object of fetching; the source of an attraction; a force, propensity, or quality which attracts."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To retrieve; to bear towards; to go and get."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To obtain as price or equivalent; to sell for."
+      }
+    ],
+    "examples": [
+      "If you put some new tyres on it, and clean it up a bit, the car should fetch about $5,000"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/fetch-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fetch-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fever",
+    "word": "fever",
+    "ipa_uk": "/ˈfiːvə/",
+    "ipa_us": "/ˈfivɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A higher than normal body temperature of a person (or, generally, a mammal), usually caused by disease."
+      },
+      {
+        "pos": "noun",
+        "gloss": "(usually in combination with one or more preceding words) Any of various diseases."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To put into a fever; to affect with fever."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To become fevered."
+      }
+    ],
+    "examples": [
+      "\"I have a fever. I think I've the flu.\"",
+      "a fevered lip"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fever-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "field",
+    "word": "field",
+    "ipa_uk": "/fiːld/",
+    "ipa_us": "/fild/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A land area free of woodland, cities, and towns; open country."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A wide, open space that is usually used to grow crops or to hold farm animals."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To intercept or catch (a ball) and play it."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(and other batting sports) To be the team catching and throwing the ball, as opposed to hitting it."
+      }
+    ],
+    "examples": [
+      "There are several species of wild flowers growing in this field.",
+      "A crop circle was made in a corn field."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/field-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/field-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fifteen",
+    "word": "fifteen",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(Ireland, mostly in plural) An Irish traybake made with crushed digestive biscuits, marshmallows and glacé cherries combined with condensed milk and desiccated coconut. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fifteenth",
+    "word": "fifteenth",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "The ordinal form of the number fifteen. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The person or thing in the fifteenth position. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One of fifteen equal parts of a whole. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fifth",
+    "word": "fifth",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "The ordinal form of the number five. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One of five equal parts of a whole: one-fifth. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(US) A quantity of liquor equal to one-fifth of an American gallon, or, more commonly, 750 milliliters (that is, three quarters of a liter). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fiftieth",
+    "word": "fiftieth",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "The ordinal form of the number fifty. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The person or thing in the fiftieth position. "
+      },
+      {
+        "pos": "n",
+        "gloss": "One of fifty equal parts of a whole. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fifty",
+    "word": "fifty",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "(countable) A banknote or coin with a denomination of 50. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(cricket) A batsman's score of at least 50 runs and less than 100 runs. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fight",
+    "word": "fight",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To engage in combat with; to oppose physically, to contest with. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To contend in physical conflict, either singly or in war, battle etc. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A physical confrontation or combat between two or more people or groups. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fighting",
+    "word": "fighting",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "The act or process of contending; violence or conflict. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Engaged in war or other conflict. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A fight or battle; an occasion on which people fight "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "figure",
+    "word": "figure",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A drawing or diagram conveying information. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The representation of any form, as by drawing, painting, modelling, carving, embroidering, etc.; especially, a representation of the human body. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A person or thing representing a certain consciousness. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "figureout",
+    "word": "figureout",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(informal) To come to understand; to discover or find a solution; to deduce. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(informal) To calculate. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fillout",
+    "word": "fillout",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A negative side effect; an undesirable or unexpected consequence. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The event of small airborne particles falling to the ground in significant quantities as a result of major industrial activity, volcano eruption, sandstorm, nuclear explosion, etc. "
+      },
+      {
+        "pos": "n",
+        "gloss": "The particles themselves. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fillup",
+    "word": "fillup",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An act or process of filling up; a replenishment."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "final",
+    "word": "final",
+    "ipa_uk": "/ˈfaɪ.nəl/",
+    "ipa_us": "/ˈfaɪ.nəl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A final examination; a test or examination given at the end of a term or class; the test that concludes a class."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The last round, game or match in a contest, after which the winner is determined."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Last; ultimate."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Conclusive; decisive."
+      }
+    ],
+    "examples": [
+      "final solution;   the final day of a school term",
+      "a final judgment;   the battle of Waterloo brought the contest to a final issue"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/final-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finally",
+    "word": "finally",
+    "ipa_uk": "/ˈfaɪ.nəl.i/",
+    "ipa_us": "/ˈfaɪ.nl̩.i/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "At the end or conclusion; ultimately."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "(sequence) To finish (with); lastly (in the present)."
+      }
+    ],
+    "examples": [
+      "The contest was long, but the Romans finally conquered.",
+      "Finally, I washed my dog."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/finally-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finally-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finance",
+    "word": "finance",
+    "ipa_uk": "/faɪˈnæns/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The management of money and other assets."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The science of management of money and other assets."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To conduct, or procure money for, financial operations; manage finances."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To pay ransom."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "financial",
+    "word": "financial",
+    "ipa_uk": "/faɪˈnænʃəl/",
+    "ipa_us": "/faɪˈnænʃəl/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Related to finances."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Having dues and fees paid up to date for a club or society."
+      }
+    ],
+    "examples": [
+      "For financial reasons, we're not going to be able to continue to fund this program.",
+      "Jerry is a financial member of the club."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/financial-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "findout",
+    "word": "findout",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive, idiomatic) To discover, as by asking or investigating. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To discover or expose (someone) as disobedient, dishonest, etc. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To uncover a weakness in (someone). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "finely",
+    "word": "finely",
+    "ipa_uk": "/ˈfaɪnli/",
+    "ipa_us": "/ˈfaɪnli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "So as to produce a fine texture."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "In a fine, handsome or attractive way; very well."
+      }
+    ],
+    "examples": [
+      "Grind the meat finely."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finely-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finger",
+    "word": "finger",
+    "ipa_uk": "/ˈfɪŋəɹ/",
+    "ipa_us": "/ˈfɪŋɡə/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A slender jointed extremity of the human hand, exclusive of the thumb."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Similar or similar-looking extremities in other animals, particularly:"
+      },
+      {
+        "pos": "verb",
+        "gloss": "To identify or point out. Also put the finger on. To report to or identify for the authorities, rat on, rat out, squeal on, tattle on, turn in."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To poke, probe, feel, or fondle with a finger or fingers."
+      }
+    ],
+    "examples": [
+      "Humans have two hands and ten fingers. Each hand has one thumb and four fingers."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finger-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finish",
+    "word": "finish",
+    "ipa_uk": "/ˈfɪnɪʃ/",
+    "ipa_us": "/ˈfɪnɪʃ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "An end; the end of anything."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A protective coating given to wood or metal and other surfaces."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To complete (something)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To apply a treatment to (a surface or similar)."
+      }
+    ],
+    "examples": [
+      "The car's finish was so shiny and new.",
+      "Be sure to finish your homework before you go to bed!"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/finish-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finish-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finished",
+    "word": "finished",
+    "ipa_uk": "/ˈfɪnɪʃt/",
+    "ipa_us": "/ˈfɪnɪʃt/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To complete (something)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To apply a treatment to (a surface or similar)."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Processed or perfected."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Completed; concluded; done."
+      }
+    ],
+    "examples": [
+      "Be sure to finish your homework before you go to bed!",
+      "The furniture was finished in teak veneer."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finished-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "finishoff",
+    "word": "finishoff",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To finish completely. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To kill, to cause to die. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(slang, sex) To bring to orgasm. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "firmly",
+    "word": "firmly",
+    "ipa_uk": "/fɜːmli/",
+    "ipa_us": "/fɝmli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "(manner) In a firm or definite or strong manner."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "(manner) Securely."
+      }
+    ],
+    "examples": [
+      "She corrected him firmly but gently.",
+      "Tie the rope firmly to the post."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/firmly-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "first",
+    "word": "first",
+    "ipa_uk": "/fɪrst/",
+    "ipa_us": "/fɜːst/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The person or thing in the first position."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The first gear of an engine."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Preceding all others of a series or kind; the ordinal of one; earliest."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Most eminent or exalted; most excellent; chief; highest."
+      }
+    ],
+    "examples": [
+      "He was the first to complete the course.",
+      "I was the first runner to reach the finish line, and won the race."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/first-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fishing",
+    "word": "fishing",
+    "ipa_uk": "/ˈfɪʃɪŋ/",
+    "ipa_us": "/ˈfɪʃɪŋ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of catching fish."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The act of catching other forms of seafood, separately or together with fish."
+      }
+    ],
+    "examples": [
+      "We had a good day's fishing at the weekend."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fishing-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fitin",
+    "word": "fitin",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(intransitive, figurative) To be or become of a like type with others; (especially) to be or become socially accepted. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive, figurative) (followed by with) To conform, to be suitable. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive, figurative) (used alone or followed by with) To be consistent or reconcilable (with other facts or ideas). "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fixed",
+    "word": "fixed",
+    "ipa_uk": "/fɪkst/",
+    "ipa_us": "/fɪkst/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To pierce; now generally replaced by transfix."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To attach; to affix; to hold in place or at a particular time."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Not changing, not able to be changed, staying the same."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Stationary."
+      }
+    ],
+    "examples": [
+      "A dab of chewing gum will fix your note to the bulletin board.",
+      "Every religion has its own fixed ideas."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fixed-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flame",
+    "word": "flame",
+    "ipa_uk": "/fleɪm/",
+    "ipa_us": "/fleɪm/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The visible part of fire; a stream of burning vapour or gas, emitting light and heat."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A romantic partner or lover in a usually short-lived but passionate affair."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To produce flames; to burn with a flame or blaze."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To burst forth like flame; to break out in violence of passion; to be kindled with zeal or ardour."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flame-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flash",
+    "word": "flash",
+    "ipa_uk": "/flæʃ/",
+    "ipa_us": "/flæʃ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A device that produces a short flash of light to help illuminate a scene, mostly for night-time or indoors photography."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A sudden, short, temporary burst of light."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A very short amount of time."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cause to shine briefly or intermittently."
+      }
+    ],
+    "examples": [
+      "He flashed the light at the water, trying to see what made the noise.",
+      "The light flashed on and off."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flash-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flash-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flavour",
+    "word": "flavour",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The quality produced by the sensation of taste or, especially, of taste and smell in combined effect."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A substance used to produce a taste. Flavoring."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To add flavoring to something."
+      }
+    ],
+    "examples": [
+      "The flavor of this apple pie is delicious.",
+      "Flavor was added to the pudding."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flavour-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flesh",
+    "word": "flesh",
+    "ipa_uk": "/flɛʃ/",
+    "ipa_us": "/flɛʃ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The soft tissue of the body, especially muscle and fat."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The skin of a human or animal."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To reward (a hound, bird of prey etc.) with flesh of the animal killed, to excite it for further hunting; to train (an animal) to have an appetite for flesh."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To bury (something, especially a weapon) in flesh."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flesh-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flight",
+    "word": "flight",
+    "ipa_uk": "/flaɪt/",
+    "ipa_us": "/flaɪt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of flying."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An instance of flying."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(of a spin bowler) To throw the ball in such a way that it has more airtime and more spin than usual."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(by extension) To throw or kick something so as to send it flying with more loft or airtime than usual."
+      }
+    ],
+    "examples": [
+      "Most birds are capable of flight.",
+      "The migrating birds' flight took them to Africa."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flight-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flight-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "float",
+    "word": "float",
+    "ipa_uk": "/fləʊt/",
+    "ipa_us": "/floʊt/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A buoyant device used to support something in water or another liquid."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A mass of timber or boards fastened together, and conveyed down a stream by the current; a raft."
+      },
+      {
+        "pos": "verb",
+        "gloss": "Of an object or substance, to be supported by a liquid of greater density than the object so as that part of the object or substance remains above the surface."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cause something to be suspended in a liquid of greater density."
+      }
+    ],
+    "examples": [
+      "Attach the float and the weight to the fishing line, above the hook.",
+      "The boat floated on the water."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/float-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/float-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flood",
+    "word": "flood",
+    "ipa_uk": "/flʌd/",
+    "ipa_us": "/flʌd/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A (usually disastrous) overflow of water from a lake or other body of water due to excessive rainfall or other input of water."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A large number or quantity of anything appearing more rapidly than can easily be dealt with."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To overflow, as by water from excessive rainfall."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cover or partly fill as if by a flood."
+      }
+    ],
+    "examples": [
+      "a flood of complaints",
+      "The floor was flooded with beer."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flood-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flooded",
+    "word": "flooded",
+    "ipa_uk": "/ˈflʌdɪd/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To overflow, as by water from excessive rainfall."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cover or partly fill as if by a flood."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Filled with water from rain or rivers."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Filled with too much fluid."
+      }
+    ],
+    "examples": [
+      "The floor was flooded with beer."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "flooding",
+    "word": "flooding",
+    "ipa_uk": "/ˈflʌdɪŋ/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To overflow, as by water from excessive rainfall."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cover or partly fill as if by a flood."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An act of flooding; a flood or gush."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Emotional overwhelm sometimes leading to a primal state of rage or panic."
+      }
+    ],
+    "examples": [
+      "The floor was flooded with beer."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "floor",
+    "word": "floor",
+    "ipa_uk": "/flɔː/",
+    "ipa_us": "/flɔɹ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The interior bottom or surface of a house or building; the supporting surface of a room."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Ground (surface of the Earth, as opposed to the sky or water or underground)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cover or furnish with a floor."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To strike down or lay level with the floor; to knock down."
+      }
+    ],
+    "examples": [
+      "The room has a wooden floor.",
+      "floor a house with pine boards"
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/floor-uk.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/floor-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flour",
+    "word": "flour",
+    "ipa_uk": "/ˈflaʊə/",
+    "ipa_us": "/ˈflaʊɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Powder obtained by grinding or milling cereal grains, especially wheat, or other foodstuffs such as soybeans and potatoes, and used to bake bread, cakes, and pastry."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The food made by grinding and bolting cleaned wheat (not durum or red durum) until it meets specified levels of fineness, dryness and freedom from bran and germ, also containing any of certain enzymes, ascorbic acid and certain bleaching agents."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To apply flour to something; to cover with flour."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To reduce to flour."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flour-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flower",
+    "word": "flower",
+    "ipa_uk": "/ˈflaʊ.ə/",
+    "ipa_us": "/ˈflaʊ.ɚ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A colorful, conspicuous structure associated with angiosperms, frequently scented and attracting various insects, and which may or may not be used for sexual reproduction."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A reproductive structure in angiosperms (flowering plants), often conspicuously colourful and typically including sepals, petals, and either or both stamens and/or a pistil."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To put forth blooms."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To decorate with pictures of flowers."
+      }
+    ],
+    "examples": [
+      "This plant flowers in June."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flower-1-au.mp3",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flower-1-au.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "flying",
+    "word": "flying",
+    "ipa_uk": "/ˈflaɪ.ɪŋ/",
+    "ipa_us": "/ˈflaɪ.ɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To hit a fly ball; to hit a fly ball that is caught for an out. Compare ground (verb) and line (verb)."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To travel through the air, another gas or a vacuum, without being in contact with a grounded surface."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To flee, to escape (from)."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "That flies or can fly."
+      }
+    ],
+    "examples": [
+      "Jones flied to right in his last at-bat.",
+      "Birds of passage fly to warmer regions as it gets colder in winter."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flying-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "focus",
+    "word": "focus",
+    "ipa_uk": "/ˈfəʊ.kəs/",
+    "ipa_us": "/ˈfoʊ.kəs/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A point at which reflected or refracted rays of light converge."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A point of a conic at which rays reflected from a curve or surface converge."
+      },
+      {
+        "pos": "verb",
+        "gloss": "(followed by on or upon) To concentrate one's attention."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To cause (rays of light, etc) to converge at a single point."
+      }
+    ],
+    "examples": [
+      "The heat of sunlight at the focus of a magnifying glass can easily set dry leaves on fire.",
+      "I have to focus on my work."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "folding",
+    "word": "folding",
+    "ipa_uk": "/ˈfəʊldɪŋ/",
+    "ipa_us": "/ˈfoʊldɪŋ/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To bend (any thin material, such as paper) over so that it comes in contact with itself."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To make the proper arrangement (in a thin material) by bending."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To confine animals in a fold."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The action of folding; a fold."
+      }
+    ],
+    "examples": [
+      "If you fold the sheets, they'll fit more easily in the drawer."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/folding-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "follow",
+    "word": "follow",
+    "ipa_uk": "/ˈfɒləʊ/",
+    "ipa_us": "/ˈfɑloʊ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "(sometimes attributive) In billiards and similar games, a stroke causing a ball to follow another ball after hitting it."
+      },
+      {
+        "pos": "noun",
+        "gloss": "The act of following another user's online activity."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To go after; to pursue; to move behind in the same path or direction."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To go or come after in a sequence."
+      }
+    ],
+    "examples": [
+      "a follow shot",
+      "Follow that car!"
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/follow-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "following",
+    "word": "following",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Coming next, either in sequence or in time. "
+      },
+      {
+        "pos": "n",
+        "gloss": "A group of followers, attendants or admirers; an entourage. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "About to be specified. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "followup",
+    "word": "followup",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "Alternative form of follow-up. [A subsidiary action taken in response to an event.] "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "football",
+    "word": "football",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A sport played on foot in which teams attempt to get a ball into a goal or zone defended by the other team. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(UK, Africa, Caribbean, South Asia, uncountable) Association football, also called soccer: a game in which two teams each contend to get a round ball into the other team's goal primarily by kicking the ball. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(US, uncountable) American football: a game played on a field 100 yards long and 53 1/3 yards wide in which two teams of 11 players attempt to get an ovoid ball to the end of each other's territory. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "force",
+    "word": "force",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "Ability to influence; strength or energy of body or mind; active power; vigour; might; capacity of exercising an influence or producing an effect. "
+      },
+      {
+        "pos": "n",
+        "gloss": "(physics) A physical quantity that denotes ability to push, pull, twist or accelerate a body and which has a direction and is measured in a unit dimensioned in mass × distance/time² (ML/T²): SI: newton (N); CGS: dyne (dyn). "
+      },
+      {
+        "pos": "n",
+        "gloss": "(uncountable) The generalized abstraction of this concept. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forecast",
+    "word": "forecast",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A prediction of the weather. "
+      },
+      {
+        "pos": "v",
+        "gloss": "To estimate how something will be in the future. "
+      },
+      {
+        "pos": "n",
+        "gloss": "An estimation of a future condition. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "foreign",
+    "word": "foreign",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adj",
+        "gloss": "Located outside a country or place, especially one's own. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Originating from, characteristic of, belonging to, or being a citizen of a country or place other than the one under discussion. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "Relating to a different nation. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forest",
+    "word": "forest",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "n",
+        "gloss": "A dense uncultivated tract of trees and undergrowth, larger than woods. "
+      },
+      {
+        "pos": "n",
+        "gloss": "Any dense collection or amount. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To cover an area with trees. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forever",
+    "word": "forever",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "adv",
+        "gloss": "(duration) For all time, for all eternity; for a lifetime; for an infinite amount of time. "
+      },
+      {
+        "pos": "adv",
+        "gloss": "(duration, colloquial, hyperbolic) For a very long time, a seeming eternity. "
+      },
+      {
+        "pos": "adj",
+        "gloss": "(chiefly informal) Permanent, lasting; constant, perpetual. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forget",
+    "word": "forget",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To lose remembrance of. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(intransitive) To cease remembering. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To unintentionally not do, neglect. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forgive",
+    "word": "forgive",
+    "ipa_uk": "",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "v",
+        "gloss": "(transitive) To pardon (someone); to waive any negative feeling towards or desire for punishment or retribution against. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To pardon (something); to waive any negative feeling over or retribution for. "
+      },
+      {
+        "pos": "v",
+        "gloss": "(transitive) To waive or remit (a debt), to absolve from payment or compensation of. "
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "formal",
+    "word": "formal",
+    "ipa_uk": "/ˈfɔːməl/",
+    "ipa_us": "/ˈfɔɹməl/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Formalin."
+      },
+      {
+        "pos": "noun",
+        "gloss": "An evening gown."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Being in accord with established forms."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "Official."
+      }
+    ],
+    "examples": [
+      "She spoke formal English, without any dialect.",
+      "I'd like to make a formal complaint."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/formal-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "formally",
+    "word": "formally",
+    "ipa_uk": "/ˈfɔːməli/",
+    "ipa_us": "/ˈfɔɹməli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "In a formal manner."
+      },
+      {
+        "pos": "adverb",
+        "gloss": "In accordance with official procedure."
+      }
+    ],
+    "examples": [
+      "He was dressed too formally for the occasion.",
+      "He formally filed a complaint, which involved much paperwork."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "former",
+    "word": "former",
+    "ipa_uk": "/ˈfɔːmə/",
+    "ipa_us": "/ˈfɔɹmɚ/",
+    "defs": [
+      {
+        "pos": "adjective",
+        "gloss": "Previous."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "First of aforementioned two items. Used with the, often without a noun."
+      }
+    ],
+    "examples": [
+      "A former president;  the former East Germany",
+      "I drive two vehicles, a Chevy Camaro and an AMC Gremlin. I won the former on a game show."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/former-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "formerly",
+    "word": "formerly",
+    "ipa_uk": "/ˈfɔːməli/",
+    "ipa_us": "/ˈfɔɹmɚli/",
+    "defs": [
+      {
+        "pos": "adverb",
+        "gloss": "At some time in the past"
+      },
+      {
+        "pos": "adverb",
+        "gloss": "Previously; once"
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/formerly-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "formula",
+    "word": "formula",
+    "ipa_uk": "/ˈfɔː.mjʊ.lə/",
+    "ipa_us": "/ˈfɔɹ.mjə.lə/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Any mathematical rule expressed symbolically."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A symbolic expression of the structure of a compound."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A manufactured food simulating human breast milk, designed to be fed to babies and infants under 12 months of age."
+      }
+    ],
+    "examples": [
+      "H2O is the formula for water."
+    ],
+    "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/formula-uk.mp3",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "fortieth",
+    "word": "fortieth",
+    "ipa_uk": "/ˈfɔː.ti.əθ/",
+    "ipa_us": "/ˈfɔɹ.ti.əθ/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The person or thing in the fortieth position."
+      },
+      {
+        "pos": "noun",
+        "gloss": "One of forty equal parts of a whole."
+      },
+      {
+        "pos": "adjective",
+        "gloss": "The ordinal form of the number forty."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fortieth-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "fortune",
+    "word": "fortune",
+    "ipa_uk": "/ˈfɔːtʃuːn/",
+    "ipa_us": "/ˈfɔɹtʃun/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "Destiny, especially favorable."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A prediction or set of predictions about a person's future provided by a fortune teller."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To happen, take place."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To provide with a fortune."
+      }
+    ],
+    "examples": [
+      "She read my fortune. Apparently I will have a good love life this week, but I will have a bad week for money."
+    ],
+    "audio_uk": "",
+    "audio_us": "",
+    "cefr": "B2"
+  },
+  {
+    "id": "forty",
+    "word": "forty",
+    "ipa_uk": "/ˈfɔɹti/",
+    "ipa_us": "/ˈfɔɹti/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "A bottle of beer containing forty fluid ounces."
+      },
+      {
+        "pos": "numeral",
+        "gloss": "The cardinal number occurring after thirty-nine and before forty-one."
+      }
+    ],
+    "examples": [],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/forty-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "forward",
+    "word": "forward",
+    "ipa_uk": "/ˈfoːwəd/",
+    "ipa_us": "/foːd/",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "One of the eight players (comprising two props, one hooker, two locks, two flankers and one number eight, collectively known as the pack) whose primary task is to gain and maintain possession of the ball (compare back)."
+      },
+      {
+        "pos": "noun",
+        "gloss": "A player on a team in football (soccer) in the row nearest to the opposing team's goal, who are therefore principally responsible for scoring goals."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To advance, promote."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To send (a letter, email etc.) to a third party."
+      }
+    ],
+    "examples": [
+      "I'll be glad to forward your mail to you while you're gone.",
+      "The fire was confined to the forward portion of the store."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/forward-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "found",
+    "word": "found",
+    "ipa_uk": "/faʊnd/",
+    "ipa_us": "/faʊnd/",
+    "defs": [
+      {
+        "pos": "verb",
+        "gloss": "To encounter or discover by accident; to happen upon."
+      },
+      {
+        "pos": "verb",
+        "gloss": "To encounter or discover something being searched for; to locate."
+      },
+      {
+        "pos": "noun",
+        "gloss": "Food and lodging; board."
+      }
+    ],
+    "examples": [
+      "I found my car keys. They were under the couch."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/found-us.mp3",
+    "cefr": "B2"
+  },
+  {
+    "id": "foundation",
+    "word": "foundation",
+    "ipa_uk": "/faʊnˈdeɪʃən/",
+    "ipa_us": "",
+    "defs": [
+      {
+        "pos": "noun",
+        "gloss": "The act of founding, fixing, establishing, or beginning to erect."
+      },
+      {
+        "pos": "noun",
+        "gloss": "That upon which anything is founded; that on which anything stands, and by which it is supported; the lowest and supporting layer of a superstructure; underbuilding."
+      }
+    ],
+    "examples": [
+      "The foundation of his institute has been wrought with difficulty."
+    ],
+    "audio_uk": "",
+    "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/foundation-us.mp3",
+    "cefr": "B2"
+  }
+]
