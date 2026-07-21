@@ -1,279 +1,183 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
-import wordsData from "@/data/words.json";
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { FlashCard } from "@/components/FlashCard";
+import { GradeButtons } from "@/components/GradeButtons";
+import { SoftComplete } from "@/components/SoftComplete";
+import { useUserState } from "@/components/UserStateProvider";
+import { playWordAudio } from "@/lib/audio";
+import { isDue } from "@/lib/srs";
+import { localDateKey } from "@/lib/streak";
+import { wordsForDeck } from "@/lib/words";
 
-type Def = { pos: string; gloss: string };
-type Word = {
-  id: string;
-  word: string;
-  ipa_uk: string;
-  ipa_us: string;
-  defs: Def[];
-  examples: string[];
-  audio_uk: string;
-  audio_us: string;
-  cefr: string;
-};
+const DECK = "core-b2";
 
-const WORDS = wordsData as Word[];
-const KEY = "worddeck:progress:v1";
-
-type Progress = Record<string, { box: number; due: number; seen: number }>;
-
-function loadProgress(): Progress {
-  if (typeof window === "undefined") return {};
-  try {
-    return JSON.parse(localStorage.getItem(KEY) || "{}") as Progress;
-  } catch {
-    return {};
-  }
-}
-
-function saveProgress(p: Progress) {
-  localStorage.setItem(KEY, JSON.stringify(p));
-}
-
-function playUrl(url: string) {
-  if (!url) return;
-  const a = new Audio(url);
-  void a.play().catch(() => {
-    /* autoplay / cors */
-  });
-}
-
-function speak(word: string, lang: "en-GB" | "en-US") {
-  if (typeof window === "undefined" || !window.speechSynthesis) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(word);
-  u.lang = lang;
-  const voices = window.speechSynthesis.getVoices();
-  const pref =
-    voices.find((v) => v.lang === lang) ||
-    voices.find((v) => v.lang.startsWith(lang.slice(0, 2)));
-  if (pref) u.voice = pref;
-  window.speechSynthesis.speak(u);
-}
-
-export default function Home() {
-  const [prog, setProg] = useState<Progress>({});
+export default function TodayPage() {
+  const { state, ready, grade, registerNew } = useUserState();
   const [idx, setIdx] = useState(0);
   const [flipped, setFlipped] = useState(false);
-  const [ready, setReady] = useState(false);
-  const [filter, setFilter] = useState<"due" | "all">("due");
+  const [sessionDone, setSessionDone] = useState(0);
+
+  const words = useMemo(() => wordsForDeck(DECK), []);
+
+  const dueQueue = useMemo(() => {
+    const now = Date.now();
+    return words.filter((w) => isDue(state.progress[w.id], now));
+  }, [words, state.progress]);
+
+  // Keep idx in range when queue shrinks
+  useEffect(() => {
+    if (idx >= dueQueue.length) setIdx(0);
+  }, [dueQueue.length, idx]);
 
   useEffect(() => {
-    setProg(loadProgress());
-    setReady(true);
-    // warm voices
     window.speechSynthesis?.getVoices();
   }, []);
 
-  const queue = useMemo(() => {
-    const now = Date.now();
-    if (filter === "all") return WORDS;
-    const due = WORDS.filter((w) => {
-      const p = prog[w.id];
-      if (!p) return true;
-      return p.due <= now;
-    });
-    return due.length ? due : WORDS;
-  }, [prog, filter]);
-
-  const word = queue[Math.min(idx, Math.max(0, queue.length - 1))] || WORDS[0];
-
-  const go = useCallback(
-    (delta: number) => {
-      setFlipped(false);
-      setIdx((i) => {
-        const n = queue.length || 1;
-        return (i + delta + n) % n;
-      });
-    },
-    [queue.length],
-  );
-
-  const grade = (good: boolean) => {
-    if (!word) return;
-    const prev = prog[word.id] || { box: 0, due: 0, seen: 0 };
-    const box = good ? Math.min(5, prev.box + 1) : 0;
-    const days = [0, 1, 2, 4, 7, 15][box] ?? 1;
-    const next: Progress = {
-      ...prog,
-      [word.id]: {
-        box,
-        due: Date.now() + days * 86400000,
-        seen: prev.seen + 1,
-      },
-    };
-    setProg(next);
-    saveProgress(next);
-    go(1);
-  };
-
-  const play = (which: "uk" | "us") => {
-    if (!word) return;
-    const url = which === "uk" ? word.audio_uk : word.audio_us;
-    if (url) playUrl(url);
-    else speak(word.word, which === "uk" ? "en-GB" : "en-US");
-  };
-
-  if (!ready || !word) {
+  if (!ready) {
     return (
-      <div className="min-h-screen grid place-items-center bg-zinc-950 text-zinc-100">
-        Loading…
+      <div className="grid min-h-[50vh] place-items-center lw-muted">Loading…</div>
+    );
+  }
+
+  const word = dueQueue[Math.min(idx, Math.max(0, dueQueue.length - 1))];
+  const accent = state.settings.accent;
+
+  const today = localDateKey();
+  const newLeft =
+    state.settings.newPerDay -
+    (state.newLearnedOn === today ? state.newLearnedCount : 0);
+
+  const onGrade = (good: boolean) => {
+    if (!word || !flipped) return;
+    grade(word.id, good);
+    setSessionDone((n) => n + 1);
+    setFlipped(false);
+    // queue will recompute; advance softly
+    setIdx((i) => (dueQueue.length <= 1 ? 0 : i % Math.max(1, dueQueue.length - 1)));
+  };
+
+  const learnBatch = () => {
+      const candidates = words.filter((w) => !state.progress[w.id]);
+      let added = 0;
+      const limit = Math.min(newLeft, 10);
+      for (const w of candidates) {
+        if (added >= limit) break;
+        if (registerNew(w.id)) added += 1;
+      }
+      setFlipped(false);
+      setIdx(0);
+      return added;
+    };
+
+  if (!word) {
+    return (
+      <div className="mx-auto max-w-lg px-4 py-8 lw-fade-up">
+        <SoftComplete
+          title={sessionDone > 0 ? "Done for now" : "You're clear"}
+          subtitle={
+            sessionDone > 0
+              ? `Nice — ${sessionDone} card${sessionDone === 1 ? "" : "s"} this sit. Streak ${state.streak} day${state.streak === 1 ? "" : "s"}.`
+              : newLeft > 0
+                ? "Nothing is due. Learn a few new words, or enjoy the break."
+                : "Nothing is due. Come back tomorrow — your streak is waiting."
+          }
+        />
+        <div className="mt-6 flex flex-col gap-2">
+          {newLeft > 0 ? (
+            <button
+              type="button"
+              onClick={() => learnBatch()}
+              className="lw-btn rounded-xl py-3 text-sm font-semibold text-white"
+              style={{ background: "var(--accent)" }}
+            >
+              Learn {Math.min(newLeft, 10)} new
+            </button>
+          ) : null}
+          <Link
+            href="/decks"
+            className="rounded-xl border py-3 text-center text-sm lw-muted"
+            style={{ borderColor: "var(--border)" }}
+          >
+            Browse decks
+          </Link>
+        </div>
       </div>
     );
   }
 
-  const seen = Object.keys(prog).length;
-
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
-      <header className="mx-auto flex max-w-lg items-center justify-between px-4 py-4">
+    <div className="mx-auto max-w-lg px-4 py-6 lw-fade-up">
+      <div className="mb-4 flex items-end justify-between gap-3">
         <div>
-          <div className="text-lg font-semibold tracking-tight">WordDeck</div>
-          <div className="text-xs text-zinc-500">
-            IELTS mid · EN gloss · UK/US audio
-          </div>
+          <h1 className="text-lg font-semibold tracking-tight">Today</h1>
+          <p className="text-xs lw-subtle">
+            Review due cards · flip before you grade
+          </p>
         </div>
-        <div className="text-right text-xs text-zinc-400">
+        <div className="text-right text-xs lw-muted">
           <div>
-            {idx + 1}/{queue.length}
+            {Math.min(idx + 1, dueQueue.length)}/{dueQueue.length} due
           </div>
-          <div>{seen} started</div>
+          {state.streak > 0 ? <div>🔥 {state.streak} day streak</div> : null}
         </div>
-      </header>
+      </div>
 
-      <main className="mx-auto max-w-lg px-4 pb-10">
-        <div className="mb-3 flex gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              setFilter("due");
-              setIdx(0);
-              setFlipped(false);
-            }}
-            className={`rounded-full px-3 py-1 text-xs ${
-              filter === "due"
-                ? "bg-sky-500 text-white"
-                : "bg-zinc-800 text-zinc-300"
-            }`}
-          >
-            Review
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setFilter("all");
-              setIdx(0);
-              setFlipped(false);
-            }}
-            className={`rounded-full px-3 py-1 text-xs ${
-              filter === "all"
-                ? "bg-sky-500 text-white"
-                : "bg-zinc-800 text-zinc-300"
-            }`}
-          >
-            All words
-          </button>
-        </div>
+      <FlashCard
+        key={word.id}
+        word={word}
+        flipped={flipped}
+        onFlip={() => setFlipped((f) => !f)}
+        accent={accent}
+      />
 
+      <div className="mt-4 grid grid-cols-2 gap-2">
         <button
           type="button"
-          onClick={() => setFlipped((f) => !f)}
-          className="w-full rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 text-left shadow-xl transition hover:border-zinc-700 min-h-[280px]"
+          onClick={() => playWordAudio(word, "us")}
+          className="lw-btn rounded-xl border py-3 text-sm font-medium lw-card"
+          style={{ borderColor: "var(--border)" }}
         >
-          <div className="mb-2 flex items-center justify-between gap-2">
-            <span className="text-[10px] uppercase tracking-widest text-zinc-500">
-              {word.cefr}
-            </span>
-            <span className="text-[10px] text-zinc-500">
-              tap to {flipped ? "hide" : "show"}
-            </span>
-          </div>
-          <div className="text-3xl font-semibold tracking-tight">
-            {word.word}
-          </div>
-          <div className="mt-2 flex flex-wrap gap-3 text-sm text-zinc-400">
-            {word.ipa_uk ? <span>UK {word.ipa_uk}</span> : null}
-            {word.ipa_us ? <span>US {word.ipa_us}</span> : null}
-          </div>
-
-          {flipped ? (
-            <div className="mt-5 space-y-3 border-t border-zinc-800 pt-4">
-              {word.defs.map((d, i) => (
-                <p key={i} className="text-sm leading-relaxed text-zinc-200">
-                  {d.pos ? (
-                    <span className="mr-2 text-sky-400/90">{d.pos}</span>
-                  ) : null}
-                  {d.gloss}
-                </p>
-              ))}
-              {word.examples.map((ex, i) => (
-                <p key={i} className="text-sm italic text-zinc-400">
-                  “{ex}”
-                </p>
-              ))}
-            </div>
-          ) : (
-            <p className="mt-8 text-sm text-zinc-500">
-              Recall the meaning, then reveal.
-            </p>
-          )}
+          US sound
         </button>
+        <button
+          type="button"
+          onClick={() => playWordAudio(word, "uk")}
+          className="lw-btn rounded-xl border py-3 text-sm font-medium lw-card"
+          style={{ borderColor: "var(--border)" }}
+        >
+          UK sound
+        </button>
+      </div>
+      <p className="mt-2 text-[11px] leading-relaxed lw-subtle">
+        Default accent: <strong className="lw-muted">{accent.toUpperCase()}</strong>
+        . US is common for general English & TOEFL-style materials; UK for
+        British English (often IELTS listening). Change in Settings.
+      </p>
 
-        <div className="mt-4 grid grid-cols-2 gap-2">
-          <button
-            type="button"
-            onClick={() => play("uk")}
-            className="rounded-xl bg-zinc-900 border border-zinc-800 py-3 text-sm font-medium hover:bg-zinc-800"
-          >
-            UK sound
-          </button>
-          <button
-            type="button"
-            onClick={() => play("us")}
-            className="rounded-xl bg-zinc-900 border border-zinc-800 py-3 text-sm font-medium hover:bg-zinc-800"
-          >
-            US sound
-          </button>
-        </div>
+      <div className="mt-3">
+        <GradeButtons
+          enabled={flipped}
+          onAgain={() => onGrade(false)}
+          onGotIt={() => onGrade(true)}
+        />
+        {!flipped ? (
+          <p className="mt-2 text-center text-[11px] lw-subtle">
+            Reveal the card to enable Again / Got it
+          </p>
+        ) : null}
+      </div>
 
-        <div className="mt-3 grid grid-cols-2 gap-2">
-          <button
-            type="button"
-            onClick={() => grade(false)}
-            className="rounded-xl bg-rose-500/15 border border-rose-500/30 py-3 text-sm font-semibold text-rose-300"
-          >
-            Again
-          </button>
-          <button
-            type="button"
-            onClick={() => grade(true)}
-            className="rounded-xl bg-emerald-500/15 border border-emerald-500/30 py-3 text-sm font-semibold text-emerald-300"
-          >
-            Got it
-          </button>
-        </div>
-
-        <div className="mt-3 flex justify-between">
-          <button
-            type="button"
-            onClick={() => go(-1)}
-            className="text-sm text-zinc-500 hover:text-zinc-300"
-          >
-            ← Prev
-          </button>
-          <button
-            type="button"
-            onClick={() => go(1)}
-            className="text-sm text-zinc-500 hover:text-zinc-300"
-          >
-            Next →
-          </button>
-        </div>
-      </main>
+      {newLeft > 0 ? (
+        <button
+          type="button"
+          onClick={() => learnBatch()}
+          className="mt-6 w-full text-center text-sm lw-muted hover:opacity-90"
+        >
+          + Learn new ({newLeft} left today)
+        </button>
+      ) : null}
     </div>
   );
 }

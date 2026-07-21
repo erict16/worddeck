@@ -20,7 +20,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drink-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "drive",
@@ -51,7 +52,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/drive-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drive-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "driver",
@@ -71,7 +73,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/driver-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "driving",
@@ -102,7 +105,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/driving-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "dropout",
@@ -124,7 +128,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "drugstore",
@@ -140,7 +145,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/drugstore-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "drunk",
@@ -171,7 +177,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/drunk-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "dryoff",
@@ -195,7 +202,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "dryup",
@@ -219,7 +227,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "during",
@@ -246,7 +255,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/during-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/during-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "dying",
@@ -276,7 +286,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/dying-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eachother",
@@ -294,7 +305,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "early",
@@ -325,7 +337,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/early-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/early-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "earth",
@@ -356,7 +369,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/earth-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/earth-us.ogg",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "easily",
@@ -378,7 +392,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/easily-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eastern",
@@ -398,7 +413,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eastern-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eatout",
@@ -422,7 +438,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eatup",
@@ -446,7 +463,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "economic",
@@ -466,7 +484,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "economy",
@@ -492,7 +511,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/economy-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "edition",
@@ -514,7 +534,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/edition-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "editor",
@@ -534,7 +555,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/editor-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/editor-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "educate",
@@ -552,7 +574,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/educate-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/educate-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "educated",
@@ -578,7 +601,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "education",
@@ -601,7 +625,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/education-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/education-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "effect",
@@ -628,7 +653,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/effect-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effect-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "effective",
@@ -655,7 +681,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effective-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "effectively",
@@ -675,7 +702,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "efficient",
@@ -702,7 +730,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/efficient-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "efficiently",
@@ -718,7 +747,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "effort",
@@ -749,7 +779,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/effort-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eight",
@@ -779,7 +810,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eight-1-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eighteen",
@@ -795,7 +827,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eighteen-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eighteenth",
@@ -819,7 +852,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eighteenth-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eighth",
@@ -843,7 +877,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eightieth",
@@ -867,7 +902,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eighty",
@@ -887,7 +923,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "either",
@@ -903,7 +940,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elbow",
@@ -927,7 +965,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elderly",
@@ -951,7 +990,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elect",
@@ -975,7 +1015,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "election",
@@ -999,7 +1040,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "electric",
@@ -1029,7 +1071,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electric-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "electrical",
@@ -1049,7 +1092,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electrical-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "electricity",
@@ -1069,7 +1113,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electricity-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "electronic",
@@ -1089,7 +1134,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/electronic-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elegant",
@@ -1111,7 +1157,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/elegant-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "element",
@@ -1142,7 +1189,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/element-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elevator",
@@ -1162,7 +1210,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eleven",
@@ -1186,7 +1235,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/eleven-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eleven-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eleventh",
@@ -1210,7 +1260,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eleventh-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "elsewhere",
@@ -1234,7 +1285,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/elsewhere-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "email",
@@ -1265,7 +1317,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/email-1-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "embarrass",
@@ -1288,7 +1341,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrass-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "embarrassed",
@@ -1319,7 +1373,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "embarrassing",
@@ -1350,7 +1405,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrassing-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/embarrassing-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emerge",
@@ -1372,7 +1428,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emergency",
@@ -1394,7 +1451,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emergency-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emotion",
@@ -1414,7 +1472,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/emotion-ca.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emotion-ca.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emotional",
@@ -1436,7 +1495,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emotionally",
@@ -1458,7 +1518,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emphasis",
@@ -1481,7 +1542,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/emphasis-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "emphasize",
@@ -1499,7 +1561,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "empire",
@@ -1530,7 +1593,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/empire-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "employ",
@@ -1561,7 +1625,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/employ-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "employee",
@@ -1579,7 +1644,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/employee-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "employer",
@@ -1595,7 +1661,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "employment",
@@ -1619,7 +1686,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "empty",
@@ -1643,7 +1711,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enable",
@@ -1667,7 +1736,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "encounter",
@@ -1691,7 +1761,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "encourage",
@@ -1715,7 +1786,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "endin",
@@ -1731,7 +1803,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "ending",
@@ -1755,7 +1828,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "endup",
@@ -1779,7 +1853,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enemy",
@@ -1803,7 +1878,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "energy",
@@ -1823,7 +1899,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/energy-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "engage",
@@ -1843,7 +1920,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engage-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "engaged",
@@ -1871,7 +1949,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engaged-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "engine",
@@ -1901,7 +1980,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engine-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "engineer",
@@ -1929,7 +2009,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/engineer-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engineer-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "engineering",
@@ -1957,7 +2038,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/engineering-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enjoy",
@@ -1980,7 +2062,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enjoy-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enjoyable",
@@ -1998,7 +2081,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enjoyment",
@@ -2020,7 +2104,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enjoyment-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enormous",
@@ -2040,7 +2125,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enormous-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enough",
@@ -2071,7 +2157,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enough-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enough-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enquiry",
@@ -2093,7 +2180,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enquiry-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enquiry-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "ensure",
@@ -2115,7 +2203,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enter",
@@ -2146,7 +2235,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enter-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enter-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entertain",
@@ -2177,7 +2267,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entertain-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entertainer",
@@ -2197,7 +2288,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entertaining",
@@ -2228,7 +2320,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entertaining-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enthusiasm",
@@ -2248,7 +2341,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/enthusiasm-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/enthusiasm-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "enthusiastic",
@@ -2266,7 +2360,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entire",
@@ -2296,7 +2391,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entire-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entirely",
@@ -2319,7 +2415,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entirely-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entitle",
@@ -2339,7 +2436,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entrance",
@@ -2362,7 +2460,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/entrance-1-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "entry",
@@ -2384,7 +2483,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/entry.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/entry.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "envelope",
@@ -2404,7 +2504,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/envelope-1-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/envelope-1-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "environment",
@@ -2424,7 +2525,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/environment-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/environment-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "equal",
@@ -2455,7 +2557,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equal-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "equally",
@@ -2478,7 +2581,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equally-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "equipment",
@@ -2498,7 +2602,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equipment-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "equivalent",
@@ -2528,7 +2633,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/equivalent-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "error",
@@ -2552,7 +2658,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "escape",
@@ -2576,7 +2683,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "especially",
@@ -2600,7 +2708,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "essay",
@@ -2624,7 +2733,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "essential",
@@ -2648,7 +2758,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "essentially",
@@ -2664,7 +2775,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "establish",
@@ -2688,7 +2800,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "estate",
@@ -2712,7 +2825,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "estimate",
@@ -2740,7 +2854,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/estimate-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "evening",
@@ -2760,7 +2875,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/evening-1-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "event",
@@ -2786,7 +2902,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/event-1-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "eventually",
@@ -2808,7 +2925,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/eventually-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "every",
@@ -2824,7 +2942,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "everybody",
@@ -2840,7 +2959,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/everybody-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everybody-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "everyone",
@@ -2856,7 +2976,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everyone-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "everything",
@@ -2879,7 +3000,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everything-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "everywhere",
@@ -2902,7 +3024,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/everywhere-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "evidence",
@@ -2929,7 +3052,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/evidence-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exact",
@@ -2960,7 +3084,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exact-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exactly",
@@ -2987,7 +3112,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exactly-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exaggerate",
@@ -3005,7 +3131,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exaggerate-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exaggerated",
@@ -3027,7 +3154,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exaggerated-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "examination",
@@ -3047,7 +3175,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/examination-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "examine",
@@ -3070,7 +3199,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/examine-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "example",
@@ -3094,7 +3224,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/example-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excellent",
@@ -3118,7 +3249,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excellent-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "except",
@@ -3149,7 +3281,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/except-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/except-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exception",
@@ -3171,7 +3304,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exception-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exchange",
@@ -3194,7 +3328,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exchange-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excite",
@@ -3217,7 +3352,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excite-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excited",
@@ -3248,7 +3384,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excited-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excitement",
@@ -3268,7 +3405,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/excitement-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/excitement-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exciting",
@@ -3299,7 +3437,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exciting-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exclude",
@@ -3321,7 +3460,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/exclude-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excluding",
@@ -3348,7 +3488,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "excuse",
@@ -3379,7 +3520,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "executive",
@@ -3409,7 +3551,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/executive-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exercise",
@@ -3433,7 +3576,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exhibit",
@@ -3457,7 +3601,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exhibition",
@@ -3481,7 +3626,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "exist",
@@ -3497,7 +3643,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "existence",
@@ -3517,7 +3664,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expand",
@@ -3541,7 +3689,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expect",
@@ -3565,7 +3714,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expectation",
@@ -3585,7 +3735,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expectation-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expected",
@@ -3612,7 +3763,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expected-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expense",
@@ -3639,7 +3791,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expense-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expensive",
@@ -3659,7 +3812,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/expensive-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expensive-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "experience",
@@ -3685,7 +3839,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/experience-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experience-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "experienced",
@@ -3709,7 +3864,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experienced-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "experiment",
@@ -3737,7 +3893,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/experiment-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expert",
@@ -3768,7 +3925,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expert-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "explain",
@@ -3790,7 +3948,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explain-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "explanation",
@@ -3813,7 +3972,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explanation-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "explode",
@@ -3836,7 +3996,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explode-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "explore",
@@ -3862,7 +4023,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explore-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "explosion",
@@ -3882,7 +4044,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/explosion-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "export",
@@ -3913,7 +4076,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/export-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expose",
@@ -3933,7 +4097,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expose-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "express",
@@ -3964,7 +4129,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/express-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "expression",
@@ -3984,7 +4150,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/expression-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extend",
@@ -4006,7 +4173,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extension",
@@ -4026,7 +4194,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/extension-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extensive",
@@ -4050,7 +4219,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extent",
@@ -4074,7 +4244,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extra",
@@ -4098,7 +4269,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extreme",
@@ -4122,7 +4294,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "extremely",
@@ -4138,7 +4311,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faceupto",
@@ -4154,7 +4328,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "facility",
@@ -4178,7 +4353,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "factor",
@@ -4202,7 +4378,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "factory",
@@ -4228,7 +4405,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/factory-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "failure",
@@ -4252,7 +4430,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faint",
@@ -4283,7 +4462,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faint-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faintly",
@@ -4299,7 +4479,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faintly-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fairly",
@@ -4322,7 +4503,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fairly-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faith",
@@ -4345,7 +4527,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faith-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faithful",
@@ -4376,7 +4559,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faithful-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faithfully",
@@ -4398,7 +4582,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "false",
@@ -4429,7 +4614,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/false-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/false-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "familiar",
@@ -4460,7 +4646,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/familiar-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "family",
@@ -4491,7 +4678,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/family-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/family-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "famous",
@@ -4517,7 +4705,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/famous-us.ogg",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fancy",
@@ -4548,7 +4737,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fancy-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "farmer",
@@ -4568,7 +4758,8 @@
     "examples": [],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/farmer-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farmer-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "farming",
@@ -4598,7 +4789,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farming-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "farther",
@@ -4620,7 +4812,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/farther-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "farthest",
@@ -4640,7 +4833,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fashion",
@@ -4670,7 +4864,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fashion-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fashionable",
@@ -4697,7 +4892,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fashionable-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fasten",
@@ -4720,7 +4916,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fasten-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "father",
@@ -4750,7 +4947,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/father-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/father-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "faucet",
@@ -4770,7 +4968,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/faucet-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fault",
@@ -4800,7 +4999,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/fault-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "favour",
@@ -4831,7 +5031,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/favour-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "favourite",
@@ -4862,7 +5063,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/favourite-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/favourite-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "feather",
@@ -4892,7 +5094,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feather-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "feature",
@@ -4920,7 +5123,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feature-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "february",
@@ -4940,7 +5144,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "federal",
@@ -4968,7 +5173,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/federal-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "feeling",
@@ -4999,7 +5205,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/feeling-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/feeling-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fellow",
@@ -5029,7 +5236,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fellow-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "female",
@@ -5056,7 +5264,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/female-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fence",
@@ -5084,7 +5293,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fence-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "festival",
@@ -5108,7 +5318,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/festival-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fetch",
@@ -5138,7 +5349,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/fetch-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fetch-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fever",
@@ -5169,7 +5381,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fever-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "field",
@@ -5200,7 +5413,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/field-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/field-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fifteen",
@@ -5216,7 +5430,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fifteenth",
@@ -5240,7 +5455,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fifth",
@@ -5264,7 +5480,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fiftieth",
@@ -5288,7 +5505,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fifty",
@@ -5308,7 +5526,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fight",
@@ -5332,7 +5551,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fighting",
@@ -5356,7 +5576,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "figure",
@@ -5380,7 +5601,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "figureout",
@@ -5400,7 +5622,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fillout",
@@ -5424,7 +5647,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fillup",
@@ -5440,7 +5664,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "final",
@@ -5471,7 +5696,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/final-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finally",
@@ -5494,7 +5720,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/finally-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finally-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finance",
@@ -5522,7 +5749,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "financial",
@@ -5545,7 +5773,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/financial-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "findout",
@@ -5569,7 +5798,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finely",
@@ -5591,7 +5821,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finely-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finger",
@@ -5621,7 +5852,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finger-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finish",
@@ -5652,7 +5884,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/finish-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finish-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finished",
@@ -5683,7 +5916,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/finished-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "finishoff",
@@ -5707,7 +5941,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "firmly",
@@ -5730,7 +5965,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/firmly-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "first",
@@ -5761,7 +5997,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/first-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fishing",
@@ -5783,7 +6020,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fishing-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fitin",
@@ -5807,7 +6045,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fixed",
@@ -5838,7 +6077,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fixed-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flame",
@@ -5866,7 +6106,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flame-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flash",
@@ -5897,7 +6138,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flash-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flash-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flavour",
@@ -5924,7 +6166,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flavour-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flesh",
@@ -5952,7 +6195,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flesh-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flight",
@@ -5983,7 +6227,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flight-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flight-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "float",
@@ -6014,7 +6259,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/float-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/float-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flood",
@@ -6045,7 +6291,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flood-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flooded",
@@ -6075,7 +6322,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flooding",
@@ -6105,7 +6353,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "floor",
@@ -6136,7 +6385,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/floor-uk.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/floor-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flour",
@@ -6164,7 +6414,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flour-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flower",
@@ -6194,7 +6445,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/flower-1-au.mp3",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flower-1-au.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "flying",
@@ -6225,7 +6477,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/flying-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "focus",
@@ -6256,7 +6509,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "folding",
@@ -6286,7 +6540,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/folding-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "follow",
@@ -6317,7 +6572,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/follow-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "following",
@@ -6341,7 +6597,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "followup",
@@ -6357,7 +6614,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "football",
@@ -6381,7 +6639,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "force",
@@ -6405,7 +6664,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forecast",
@@ -6429,7 +6689,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "foreign",
@@ -6453,7 +6714,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forest",
@@ -6477,7 +6739,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forever",
@@ -6501,7 +6764,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forget",
@@ -6525,7 +6789,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forgive",
@@ -6549,7 +6814,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "formal",
@@ -6580,7 +6846,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/formal-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "formally",
@@ -6603,7 +6870,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "former",
@@ -6626,7 +6894,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/former-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "formerly",
@@ -6646,7 +6915,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/formerly-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "formula",
@@ -6672,7 +6942,8 @@
     ],
     "audio_uk": "https://api.dictionaryapi.dev/media/pronunciations/en/formula-uk.mp3",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fortieth",
@@ -6696,7 +6967,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/fortieth-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "fortune",
@@ -6726,7 +6998,8 @@
     ],
     "audio_uk": "",
     "audio_us": "",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forty",
@@ -6746,7 +7019,8 @@
     "examples": [],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/forty-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "forward",
@@ -6777,7 +7051,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/forward-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "found",
@@ -6803,7 +7078,8 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/found-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   },
   {
     "id": "foundation",
@@ -6825,6 +7101,7 @@
     ],
     "audio_uk": "",
     "audio_us": "https://api.dictionaryapi.dev/media/pronunciations/en/foundation-us.mp3",
-    "cefr": "B2"
+    "cefr": "B2",
+    "deckId": "core-b2"
   }
 ]
