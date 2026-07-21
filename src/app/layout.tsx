@@ -43,29 +43,30 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
       </head>
       <body className="min-h-screen antialiased">
-        <ThemeProvider>
-                  <UserStateProvider>
-                    <SyncBootstrap />
-                    <div className="flex min-h-screen flex-col">
-              <AppHeader />
-              <main className="flex-1">{children}</main>
-              <footer className="border-t py-4 text-center text-xs lw-subtle"
-                style={{ borderColor: "var(--border)" }}
-              >
-                <div className="mx-auto flex max-w-lg flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4">
-                  <span>© {new Date().getFullYear()} Lumen Words</span>
-                  <a href="/mobile" className="hover:opacity-80">
-                    Mobile?
-                  </a>
-                  <a href="/settings" className="hover:opacity-80">
-                    Settings
-                  </a>
-                </div>
-              </footer>
-            </div>
-          </UserStateProvider>
-        </ThemeProvider>
-      </body>
+              <ThemeProvider>
+                <UserStateProvider>
+                  <SyncBootstrap />
+                  <div className="flex min-h-screen flex-col">
+                    <AppHeader />
+                    <main className="flex-1">{children}</main>
+                    <footer
+                      className="border-t py-4 text-center text-xs lw-subtle"
+                      style={{ borderColor: "var(--border)" }}
+                    >
+                      <div className="mx-auto flex max-w-lg flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4">
+                        <span>© {new Date().getFullYear()} Lumen Words</span>
+                        <a href="/mobile" className="hover:opacity-80">
+                          Mobile?
+                        </a>
+                        <a href="/settings" className="hover:opacity-80">
+                          Settings
+                        </a>
+                      </div>
+                    </footer>
+                  </div>
+                </UserStateProvider>
+              </ThemeProvider>
+            </body>
     </html>
   );
 }
